@@ -2,233 +2,148 @@
     "links": [
         {
             "source_site": "https://mybuffstreams.plus/nflstreams2",
-            "text": "Jacksonville Jaguars01:15 AMPittsburgh SteelersLive Streams",
-            "href": "https://mybuffstreams.plus/nfl/jacksonville-jaguars-pittsburgh-steelers/1539361"
+            "text": "Tulsa Golden Hurricane10:30 PMKennesaw State OwlsLive Streams",
+            "href": "https://mybuffstreams.plus/cfb/kennesaw-state-owls-tulsa-golden-hurricane/1696540"
+        },
+        {
+            "source_site": "https://mybuffstreams.plus/nflstreams2",
+            "text": "North Texas Mean Green02:00 AMBuffalo BullsLive Streams",
+            "href": "https://mybuffstreams.plus/cfb/buffalo-bulls-north-texas-mean-green/1696541"
         },
         {
             "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Charlotte Hornets12:00 AMToronto RaptorsLive Streams",
-            "href": "https://mybuffstreams.plus/nba/toronto-raptors-charlotte-hornets/1690420"
+            "text": "Cleveland Cavaliers01:00 AMSan Antonio SpursLive Streams",
+            "href": "https://mybuffstreams.plus/nba/cleveland-cavaliers-san-antonio-spurs/1690631"
         },
         {
             "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Detroit Pistons12:00 AMBrooklyn NetsLive Streams",
-            "href": "https://mybuffstreams.plus/nba/brooklyn-nets-detroit-pistons/1690421"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Orlando Magic12:00 AMPhiladelphia 76ersLive Streams",
-            "href": "https://mybuffstreams.plus/nba/orlando-magic-philadelphia-76ers/1690422"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Boston Celtics12:30 AMWashington WizardsLive Streams",
-            "href": "https://mybuffstreams.plus/nba/washington-wizards-boston-celtics/1690423"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Chicago Bulls01:00 AMMiami HeatLive Streams",
-            "href": "https://mybuffstreams.plus/nba/miami-heat-chicago-bulls/1690424"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Dallas Mavericks01:00 AMMilwaukee BucksLive Streams",
-            "href": "https://mybuffstreams.plus/nba/dallas-mavericks-milwaukee-bucks/1690425"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Memphis Grizzlies01:00 AMGolden State WarriorsLive Streams",
-            "href": "https://mybuffstreams.plus/nba/golden-state-warriors-memphis-grizzlies/1690426"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Houston Rockets01:30 AMNew York KnicksLive Streams",
-            "href": "https://mybuffstreams.plus/nba/new-york-knicks-houston-rockets/1690427"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Phoenix Suns02:00 AMAtlanta HawksLive Streams",
-            "href": "https://mybuffstreams.plus/nba/atlanta-hawks-phoenix-suns/1690428"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Utah Jazz02:00 AMMinnesota TimberwolvesLive Streams",
-            "href": "https://mybuffstreams.plus/nba/utah-jazz-minnesota-timberwolves/1690429"
-        },
-        {
-            "source_site": "https://mybuffstreams.plus/nbastreams2",
-            "text": "Los Angeles Lakers03:00 AMNew Orleans PelicansLive Streams",
-            "href": "https://mybuffstreams.plus/nba/new-orleans-pelicans-los-angeles-lakers/1690430"
+            "text": "Portland Trail Blazers04:00 AMDenver NuggetsLive Streams",
+            "href": "https://mybuffstreams.plus/nba/denver-nuggets-portland-trail-blazers/1690632"
         },
         {
             "source_site": "https://mybuffstreams.plus/mmastreams2",
-            "text": "PFL Lyon: Lapilus vs. McKee\n            - 11:00 AM ET5 days from nowLive Streams",
+            "text": "PFL Lyon: Lapilus vs. McKee\n            - 11:00 AM ET4 days from nowLive Streams",
             "href": "https://mybuffstreams.plus/title-game/pfl/pfl-lyon-lapilus-vs-mckee-live-streams-links"
         },
         {
-            "source_site": "https://mybuffstreams.plus/mmastreams2",
-            "text": "PFL MENA 12\n            - 10:00 AM ET2 days agoLive Streams",
-            "href": "https://mybuffstreams.plus/title-game/other/pfl-mena-12-live-streams-links"
-        },
-        {
             "source_site": "https://mybuffstreams.plus/boxingstreams2",
-            "text": "Floyd Mayweather Jr vs Matt Floyd\n            - 07:00 AM ET5 days from nowLive Streams",
+            "text": "Floyd Mayweather Jr vs Matt Floyd\n            - 07:00 AM ET4 days from nowLive Streams",
             "href": "https://mybuffstreams.plus/title-game/boxing/floyd-mayweather-jr-vs-matt-floyd-live-streams-links"
         },
         {
             "source_site": "https://mybuffstreams.plus/boxingstreams2",
-            "text": "Anthony Cacace vs Nick Ball\n            - 02:00 PM ET5 days from nowLive Streams",
+            "text": "Anthony Cacace vs Nick Ball\n            - 02:00 PM ET4 days from nowLive Streams",
             "href": "https://mybuffstreams.plus/title-game/boxing/anthony-cacace-vs-nick-ball-live-streams-links"
         },
         {
             "source_site": "https://mybuffstreams.plus/boxingstreams2",
-            "text": "Devin Haney vs Liam Paro\n            - 08:00 PM ET5 days from nowLive Streams",
+            "text": "Devin Haney vs Liam Paro\n            - 08:00 PM ET4 days from nowLive Streams",
             "href": "https://mybuffstreams.plus/title-game/boxing/devin-haney-vs-liam-paro-live-streams-links"
         },
         {
-            "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "19 hours from nowJacksonville JaguarsPittsburgh SteelersNFL19 hours from now",
-            "href": "https://isportsurge.ws/watch/nfl/jacksonville-jaguars-pittsburgh-steelers/449493412"
+            "source_site": "https://mybuffstreams.plus/boxingstreams2",
+            "text": "Jake Paul vs Cedric Doumbe\n            - 01:00 PM ET1 week from nowLive Streams",
+            "href": "https://mybuffstreams.plus/title-game/boxing/jake-paul-vs-cedric-doumbe-live-streams-links"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "18 hours from nowCharlotte HornetsToronto RaptorsNBA18 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/toronto-raptors-charlotte-hornets/493602640"
+            "text": "13 hours from nowCleveland CavaliersSan Antonio SpursNBA13 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/cleveland-cavaliers-san-antonio-spurs/493664252"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "18 hours from nowDetroit PistonsBrooklyn NetsNBA18 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/brooklyn-nets-detroit-pistons/493602932"
+            "text": "16 hours from nowPortland Trail BlazersDenver NuggetsNBA16 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/denver-nuggets-portland-trail-blazers/493664544"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "18 hours from nowOrlando MagicPhiladelphia 76ersNBA18 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/orlando-magic-philadelphia-76ers/493603224"
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "10 hours from nowTulsaKennesaw St.CFB10 hours from now",
+            "href": "https://isportsurge.ws/watch/cfb/kennesaw-state-owls-tulsa-golden-hurricane/495389680"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "19 hours from nowBoston CelticsWashington WizardsNBA19 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/washington-wizards-boston-celtics/493603516"
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "14 hours from nowNorth TexasBuffaloCFB14 hours from now",
+            "href": "https://isportsurge.ws/watch/cfb/buffalo-bulls-north-texas-mean-green/495389972"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "19 hours from nowChicago BullsMiami HeatNBA19 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/miami-heat-chicago-bulls/493603808"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "11 hours from nowOhio State BuckeyesStony Brook SeawolvesNCAA Men11 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/stony-brook-seawolves-ohio-state-buckeyes/493726740"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "19 hours from nowDallas MavericksMilwaukee BucksNBA19 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/dallas-mavericks-milwaukee-bucks/493604100"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "12 hours from nowConnecticut HuskiesDelaware State HornetsNCAA Men12 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/delaware-state-hornets-connecticut-huskies/493727324"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "19 hours from nowMemphis GrizzliesGolden State WarriorsNBA19 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/golden-state-warriors-memphis-grizzlies/493604392"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "12 hours from nowDuke Blue DevilsCampbell Fighting CamelsNCAA Men12 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/campbell-fighting-camels-duke-blue-devils/493727908"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "20 hours from nowHouston RocketsNew York KnicksNBA20 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/new-york-knicks-houston-rockets/493604684"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "12 hours from nowNorth Carolina State WolfpackNorth Carolina Tar HeelsNCAA Men12 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/north-carolina-state-wolfpack-north-carolina-tar-heels/493729368"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "20 hours from nowPhoenix SunsAtlanta HawksNBA20 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/atlanta-hawks-phoenix-suns/493604976"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "12 hours from nowTennessee Lady VolunteersAlabama A&m BulldogsNCAA Women12 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa-women/alabama-a-and-m-bulldogs-tennessee-lady-volunteers/493750392"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "20 hours from nowUtah JazzMinnesota TimberwolvesNBA20 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/utah-jazz-minnesota-timberwolves/493605268"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "13 hours from nowMaryland TerrapinsMorgan State BearsNCAA Men13 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/morgan-state-bears-maryland-terrapins/493732872"
         },
         {
-            "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "21 hours from nowLos Angeles LakersNew Orleans PelicansNBA21 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/new-orleans-pelicans-los-angeles-lakers/493605560"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "14 hours from nowSouth Carolina GamecocksClemson TigersNCAA Men14 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/south-carolina-gamecocks-clemson-tigers/493735500"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "14 hours from nowWake Forest Demon DeaconsGardner-Webb Runnin' BulldogsNCAA Men14 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/gardner-webb-runnin-bulldogs-wake-forest-demon-deacons/493735792"
         },
         {
             "source_site": "https://isportsurge.ws/mma/livestreams3",
-            "text": "In ProgressPFL MENA 12OtherLIVE",
-            "href": "https://isportsurge.ws/event/other/pfl-mena-12-live-streaming-links"
-        },
-        {
-            "source_site": "https://isportsurge.ws/mma/livestreams3",
-            "text": "5 days from nowPFL Lyon: Lapilus vs. McKeePFL5 days from now",
+            "text": "4 days from nowPFL Lyon: Lapilus vs. McKeePFL4 days from now",
             "href": "https://isportsurge.ws/event/pfl/pfl-lyon-lapilus-vs-mckee-live-streaming-links"
         },
         {
             "source_site": "https://isportsurge.ws/boxing/livestreams3",
-            "text": "5 days from nowFloyd Mayweather Jr vs Matt FloydBoxing5 days from now",
+            "text": "4 days from nowFloyd Mayweather Jr vs Matt FloydBoxing4 days from now",
             "href": "https://isportsurge.ws/event/boxing/floyd-mayweather-jr-vs-matt-floyd-live-streaming-links"
         },
         {
             "source_site": "https://isportsurge.ws/boxing/livestreams3",
-            "text": "5 days from nowAnthony Cacace vs Nick BallBoxing5 days from now",
+            "text": "4 days from nowAnthony Cacace vs Nick BallBoxing4 days from now",
             "href": "https://isportsurge.ws/event/boxing/anthony-cacace-vs-nick-ball-live-streaming-links"
         },
         {
             "source_site": "https://isportsurge.ws/boxing/livestreams3",
-            "text": "5 days from nowDevin Haney vs Liam ParoBoxing5 days from now",
+            "text": "4 days from nowDevin Haney vs Liam ParoBoxing4 days from now",
             "href": "https://isportsurge.ws/event/boxing/devin-haney-vs-liam-paro-live-streaming-links"
         },
         {
+            "source_site": "https://isportsurge.ws/boxing/livestreams3",
+            "text": "1 week from nowJake Paul vs Cedric DoumbeBoxing1 week from now",
+            "href": "https://isportsurge.ws/event/boxing/jake-paul-vs-cedric-doumbe-live-streaming-links"
+        },
+        {
             "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Jacksonville Jaguars vs Pittsburgh Steelers20:15 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nfl/jaguars-steelers-live-streaming-665003952"
+            "text": "Los Angeles Chargers vs San Francisco 49ers20:15 ET - Dec/17/2026",
+            "href": "https://crackstreams.page/live/nfl/chargers-49ers-live-streaming-665004384"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Charlotte Hornets vs Toronto Raptors19:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/hornets-raptors-live-streaming-730261440"
+            "text": "Cleveland Cavaliers vs San Antonio Spurs20:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/nba/cavaliers-spurs-live-streaming-730352592"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Detroit Pistons vs Brooklyn Nets19:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/pistons-nets-live-streaming-730261872"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Orlando Magic vs Philadelphia 76ers19:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/magic-76ers-live-streaming-730262304"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Boston Celtics vs Washington Wizards19:30 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/celtics-wizards-live-streaming-730262736"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Chicago Bulls vs Miami Heat20:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/bulls-heat-live-streaming-730263168"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Dallas Mavericks vs Milwaukee Bucks20:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/mavericks-bucks-live-streaming-730263600"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Memphis Grizzlies vs Golden State Warriors20:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/grizzlies-warriors-live-streaming-730264032"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Houston Rockets vs New York Knicks20:30 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/rockets-knicks-live-streaming-730264464"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Phoenix Suns vs Atlanta Hawks21:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/suns-hawks-live-streaming-730264896"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Utah Jazz vs Minnesota Timberwolves21:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/jazz-timberwolves-live-streaming-730265328"
-        },
-        {
-            "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Los Angeles Lakers vs New Orleans Pelicans22:00 ET - Dec/14/2026",
-            "href": "https://crackstreams.page/live/nba/lakers-pelicans-live-streaming-730265760"
+            "text": "Portland Trail Blazers vs Denver Nuggets23:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/nba/trail-blazers-nuggets-live-streaming-730353024"
         },
         {
             "source_site": "https://crackstreams.page/cfbstreams/live",
@@ -241,14 +156,44 @@
             "href": "https://crackstreams.page/live/cfb/north-texas-buffalo-live-streaming-732905712"
         },
         {
-            "source_site": "https://crackstreams.page/mmastreams/live",
-            "text": "PFL Lyon: Lapilus vs. McKee11:00 ET - Dec/19/2026",
-            "href": "https://crackstreams.page/live-event/pfl-lyon-lapilus-vs-mckee-live-stream"
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Ohio State Buckeyes vs Stony Brook Seawolves18:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/ohio-state-stony-brook-live-streaming-730445040"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Connecticut Huskies vs Delaware State Hornets19:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/uconn-delaware-state-live-streaming-730445904"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Duke Blue Devils vs Campbell Fighting Camels19:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/duke-campbell-live-streaming-730446768"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "North Carolina State Wolfpack vs North Carolina Tar Heels19:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/nc-state-north-carolina-live-streaming-730448928"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Maryland Terrapins vs Morgan State Bears20:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/maryland-morgan-state-live-streaming-730454112"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "South Carolina Gamecocks vs Clemson Tigers21:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/south-carolina-clemson-live-streaming-730458000"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Wake Forest Demon Deacons vs Gardner-Webb Runnin' Bulldogs21:00 ET - Dec/15/2026",
+            "href": "https://crackstreams.page/live/ncaa/wake-forest-gardner-webb-live-streaming-730458432"
         },
         {
             "source_site": "https://crackstreams.page/mmastreams/live",
-            "text": "PFL MENA 1210:00 ET - Dec/11/2026",
-            "href": "https://crackstreams.page/live-event/pfl-mena-12-live-stream"
+            "text": "PFL Lyon: Lapilus vs. McKee11:00 ET - Dec/19/2026",
+            "href": "https://crackstreams.page/live-event/pfl-lyon-lapilus-vs-mckee-live-stream"
         },
         {
             "source_site": "https://crackstreams.page/boxingstreams/live",
@@ -264,6 +209,11 @@
             "source_site": "https://crackstreams.page/boxingstreams/live",
             "text": "Devin Haney vs Liam Paro20:00 ET - Dec/19/2026",
             "href": "https://crackstreams.page/live-event/devin-haney-vs-liam-paro-live-stream"
+        },
+        {
+            "source_site": "https://crackstreams.page/boxingstreams/live",
+            "text": "Jake Paul vs Cedric Doumbe13:00 ET - Dec/24/2026",
+            "href": "https://crackstreams.page/live-event/jake-paul-vs-cedric-doumbe-live-stream"
         }
     ]
 }

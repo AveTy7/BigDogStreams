@@ -2,178 +2,263 @@
     "links": [
         {
             "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "In ProgressNFL RedzoneNFLLIVE",
-            "href": "https://isportsurge.ws/event/nfl/nfl-redzone-live-streaming-links"
-        },
-        {
-            "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "In ProgressLas Vegas RaidersDenver BroncosNFLLIVE",
-            "href": "https://isportsurge.ws/watch/nfl/denver-broncos-las-vegas-raiders/449497208"
-        },
-        {
-            "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "In ProgressLos Angeles RamsDallas CowboysNFLLIVE",
-            "href": "https://isportsurge.ws/watch/nfl/dallas-cowboys-los-angeles-rams/449497500"
-        },
-        {
-            "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "58 minutes from nowMinnesota VikingsDetroit LionsNFL58 minutes from now",
-            "href": "https://isportsurge.ws/watch/nfl/minnesota-vikings-detroit-lions/449497792"
+            "text": "2 hours from nowKansas City ChiefsNew England PatriotsNFL2 hours from now",
+            "href": "https://isportsurge.ws/watch/nfl/new-england-patriots-kansas-city-chiefs/449498084"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "In ProgressCleveland CavaliersUtah JazzNBALIVE",
-            "href": "https://isportsurge.ws/watch/nba/utah-jazz-cleveland-cavaliers/494372936"
+            "text": "1 hour from nowCharlotte HornetsPhiladelphia 76ersNBA1 hour from now",
+            "href": "https://isportsurge.ws/watch/nba/charlotte-hornets-philadelphia-76ers/494537040"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "In ProgressMiami HeatSacramento KingsNBALIVE",
-            "href": "https://isportsurge.ws/watch/nba/miami-heat-sacramento-kings/494373228"
+            "text": "1 hour from nowCleveland CavaliersNew York KnicksNBA1 hour from now",
+            "href": "https://isportsurge.ws/watch/nba/cleveland-cavaliers-new-york-knicks/494537332"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "In ProgressAtlanta HawksOklahoma City ThunderNBALIVE",
-            "href": "https://isportsurge.ws/watch/nba/atlanta-hawks-oklahoma-city-thunder/494373520"
+            "text": "1 hour from nowOrlando MagicSacramento KingsNBA1 hour from now",
+            "href": "https://isportsurge.ws/watch/nba/orlando-magic-sacramento-kings/494537624"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "In ProgressNew Orleans PelicansSan Antonio SpursNBALIVE",
-            "href": "https://isportsurge.ws/watch/nba/new-orleans-pelicans-san-antonio-spurs/494373812"
+            "text": "2 hours from nowBrooklyn NetsPortland Trail BlazersNBA2 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/brooklyn-nets-portland-trail-blazers/494537916"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "37 minutes from nowBoston CelticsDetroit PistonsNBA37 minutes from now",
-            "href": "https://isportsurge.ws/watch/nba/detroit-pistons-boston-celtics/494374104"
+            "text": "2 hours from nowMiami HeatChicago BullsNBA2 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/miami-heat-chicago-bulls/494538208"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "37 minutes from nowMilwaukee BucksGolden State WarriorsNBA37 minutes from now",
-            "href": "https://isportsurge.ws/watch/nba/golden-state-warriors-milwaukee-bucks/494374396"
+            "text": "2 hours from nowMinnesota TimberwolvesPhoenix SunsNBA2 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/minnesota-timberwolves-phoenix-suns/494538500"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "2 hours from nowLos Angeles ClippersIndiana PacersNBA2 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/los-angeles-clippers-indiana-pacers/494374688"
+            "text": "2 hours from nowNew Orleans PelicansMemphis GrizzliesNBA2 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/new-orleans-pelicans-memphis-grizzlies/494538792"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "2 hours from nowSan Antonio SpursMilwaukee BucksNBA2 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/san-antonio-spurs-milwaukee-bucks/494539084"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "4 hours from nowLos Angeles LakersIndiana PacersNBA4 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/los-angeles-lakers-indiana-pacers/494539376"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "5 hours from nowLos Angeles ClippersDenver NuggetsNBA5 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/los-angeles-clippers-denver-nuggets/494539668"
+        },
+        {
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "In ProgressTexas StateWestern MichiganCFBLIVE",
+            "href": "https://isportsurge.ws/watch/cfb/texas-state-bobcats-western-michigan-broncos/497817368"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "7 minutes from nowNotre Dame Fighting IrishSouth Carolina GamecocksNCAA Women7 minutes from now",
-            "href": "https://isportsurge.ws/watch/ncaa-women/south-carolina-gamecocks-notre-dame-fighting-irish/494535580"
+            "text": "In ProgressVanderbilt CommodoresWisconsin-Milwaukee PanthersNCAA MenLIVE",
+            "href": "https://isportsurge.ws/watch/ncaa/wisconsin-milwaukee-panthers-vanderbilt-commodores/494582300"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "7 minutes from nowMissouri TigersIllinois Fighting IlliniNCAA Men7 minutes from now",
-            "href": "https://isportsurge.ws/watch/ncaa/missouri-tigers-illinois-fighting-illini/494499956"
+            "text": "In ProgressLong Beach State 49ersNorthern Arizona LumberjacksNCAA WomenLIVE",
+            "href": "https://isportsurge.ws/watch/ncaa-women/northern-arizona-lumberjacks-long-beach-state-49ers/494611500"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "In ProgressArizona State Sun DevilsSan Diego TorerosNCAA MenLIVE",
-            "href": "https://isportsurge.ws/watch/ncaa/san-diego-toreros-arizona-state-sun-devils/494499372"
+            "text": "In ProgressIdaho VandalsSeattle RedhawksNCAA WomenLIVE",
+            "href": "https://isportsurge.ws/watch/ncaa-women/seattle-redhawks-idaho-vandals/494608288"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "In ProgressColorado State RamsFlorida Atlantic OwlsNCAA MenLIVE",
-            "href": "https://isportsurge.ws/watch/ncaa/florida-atlantic-owls-colorado-state-rams/494498788"
+            "text": "In ProgressMichigan WolverinesDetroit TitansNCAA MenLIVE",
+            "href": "https://isportsurge.ws/watch/ncaa/detroit-titans-michigan-wolverines/494581424"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "In ProgressCalifornia Golden BearsNebraska CornhuskersNCAA WomenLIVE",
-            "href": "https://isportsurge.ws/watch/ncaa-women/nebraska-cornhuskers-california-golden-bears/494534704"
+            "text": "In ProgressSan Francisco DonsTulsa Golden HurricaneNCAA MenLIVE",
+            "href": "https://isportsurge.ws/watch/ncaa/tulsa-golden-hurricane-san-francisco-dons/494581716"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "In ProgressLouisville CardinalsClemson TigersNCAA WomenLIVE",
-            "href": "https://isportsurge.ws/watch/ncaa-women/clemson-tigers-louisville-cardinals/494534412"
+            "text": "In ProgressNorth Carolina Tar HeelsNorfolk State SpartansNCAA WomenLIVE",
+            "href": "https://isportsurge.ws/watch/ncaa-women/norfolk-state-spartans-north-carolina-tar-heels/494607120"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "1 hour from nowLoyola Chicago RamblersNevada Wolf PackNCAA Men1 hour from now",
-            "href": "https://isportsurge.ws/watch/ncaa/loyola-chicago-ramblers-nevada-wolf-pack/494500248"
+            "text": "36 minutes from nowIowa State CyclonesNorthern Arizona LumberjacksNCAA Men36 minutes from now",
+            "href": "https://isportsurge.ws/watch/ncaa/northern-arizona-lumberjacks-iowa-state-cyclones/494582592"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "1 hour from nowStanford CardinalOhio State BuckeyesNCAA Women1 hour from now",
-            "href": "https://isportsurge.ws/watch/ncaa-women/stanford-cardinal-ohio-state-buckeyes/494536164"
+            "text": "36 minutes from nowPurdue BoilermakersCalifornia Baptist LancersNCAA Men36 minutes from now",
+            "href": "https://isportsurge.ws/watch/ncaa/california-baptist-lancers-purdue-boilermakers/494583176"
         },
         {
             "source_site": "https://isportsurge.ws/ncaa/livestreams2",
-            "text": "2 hours from nowUSC TrojansDuke Blue DevilsNCAA Women2 hours from now",
-            "href": "https://isportsurge.ws/watch/ncaa-women/usc-trojans-duke-blue-devils/494536748"
+            "text": "36 minutes from nowVirginia Tech HokiesVirginia Military KeydetsNCAA Men36 minutes from now",
+            "href": "https://isportsurge.ws/watch/ncaa/virginia-military-keydets-virginia-tech-hokies/494583468"
         },
         {
-            "source_site": "https://isportsurge.ws/mma/livestreams3",
-            "text": "In ProgressBahamondes vs CovingtonOtherLIVE",
-            "href": "https://isportsurge.ws/event/other/bahamondes-vs-covington-live-streaming-links"
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowUtah State AggiesGeorge Washington RevolutionariesNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/george-washington-revolutionaries-utah-state-aggies/494583760"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowNorthwestern WildcatsEastern Illinois PanthersNCAA Women1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa-women/northwestern-wildcats-eastern-illinois-panthers/494610040"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowNorthern Iowa PanthersBradley BravesNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/bradley-braves-northern-iowa-panthers/494586388"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowDuke Blue DevilsTexas Tech Red RaidersNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/texas-tech-red-raiders-duke-blue-devils/494584052"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowFlorida GatorsFlorida A&M RattlersNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/florida-a-and-m-rattlers-florida-gators/494584344"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowIowa HawkeyesAlabama Crimson TideNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/iowa-hawkeyes-alabama-crimson-tide/494585512"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowNorth Alabama LionsWest Florida ArgonautsNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/west-florida-argonauts-north-alabama-lions/494586096"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowPepperdine WavesQuinnipiac BobcatsNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/quinnipiac-bobcats-pepperdine-waves/494586680"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowPittsburgh PanthersCleveland State VikingsNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/cleveland-state-vikings-pittsburgh-panthers/494586972"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowStetson HattersTarleton State TexansNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/tarleton-state-texans-stetson-hatters/494587556"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowRichmond SpidersLafayette College LeopardsNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/lafayette-college-leopards-richmond-spiders/494587264"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowWest Georgia WolvesQueens RoyalsNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/queens-royals-west-georgia-wolves/494587848"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowWest Virginia MountaineersSouth Carolina State BulldogsNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/south-carolina-state-bulldogs-west-virginia-mountaineers/494588140"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "1 hour from nowWichita State ShockersJacksonville State GamecocksNCAA Men1 hour from now",
+            "href": "https://isportsurge.ws/watch/ncaa/jacksonville-state-gamecocks-wichita-state-shockers/494588432"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "2 hours from nowNorth Carolina Tar HeelsCitadel BulldogsNCAA Men2 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/citadel-bulldogs-north-carolina-tar-heels/494590184"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "2 hours from nowTexas A&M-Corpus Christi IslandersStephen F Austin LumberjacksNCAA Men2 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/texas-a-and-m-corpus-christi-islanders-stephenaustin-lumberjacks/494590768"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "2 hours from nowTexas LonghornsPrairie View A&M PanthersNCAA Men2 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/prairie-view-a-and-m-panthers-texas-longhorns/494591060"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "3 hours from nowArizona WildcatsNorthern Illinois HuskiesNCAA Men3 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/northern-illinois-huskies-arizona-wildcats/494591352"
+        },
+        {
+            "source_site": "https://isportsurge.ws/ncaa/livestreams2",
+            "text": "3 hours from nowIllinois State RedbirdsBelmont BruinsNCAA Men3 hours from now",
+            "href": "https://isportsurge.ws/watch/ncaa/illinois-state-redbirds-belmont-bruins/494591644"
         },
         {
             "source_site": "https://isportsurge.ws/boxing/livestreams3",
-            "text": "In ProgressMiller vs YokaBoxingLIVE",
-            "href": "https://isportsurge.ws/event/boxing/miller-vs-yoka-live-streaming-links"
-        },
-        {
-            "source_site": "https://isportsurge.ws/boxing/livestreams3",
-            "text": "3 days from nowJake Paul vs Cedric DoumbeBoxing3 days from now",
+            "text": "2 days from nowJake Paul vs Cedric DoumbeBoxing2 days from now",
             "href": "https://isportsurge.ws/event/boxing/jake-paul-vs-cedric-doumbe-live-streaming-links"
         },
         {
             "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "NFL Redzone13:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live-event/nfl-redzone-live-stream"
-        },
-        {
-            "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Las Vegas Raiders vs Denver Broncos16:25 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nfl/raiders-broncos-live-streaming-665009568"
-        },
-        {
-            "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Los Angeles Rams vs Dallas Cowboys16:25 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nfl/rams-cowboys-live-streaming-665010000"
-        },
-        {
-            "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Minnesota Vikings vs Detroit Lions20:20 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nfl/vikings-lions-live-streaming-665010432"
+            "text": "Kansas City Chiefs vs New England Patriots20:15 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nfl/chiefs-patriots-live-streaming-665010864"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Cleveland Cavaliers vs Utah Jazz18:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/cavaliers-jazz-live-streaming-731401056"
+            "text": "Charlotte Hornets vs Philadelphia 76ers19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/hornets-76ers-live-streaming-731643840"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Miami Heat vs Sacramento Kings18:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/heat-kings-live-streaming-731401488"
+            "text": "Cleveland Cavaliers vs New York Knicks19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/cavaliers-knicks-live-streaming-731644272"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Atlanta Hawks vs Oklahoma City Thunder19:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/hawks-thunder-live-streaming-731401920"
+            "text": "Orlando Magic vs Sacramento Kings19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/magic-kings-live-streaming-731644704"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "New Orleans Pelicans vs San Antonio Spurs19:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/pelicans-spurs-live-streaming-731402352"
+            "text": "Brooklyn Nets vs Portland Trail Blazers19:30 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/nets-trail-blazers-live-streaming-731645136"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Boston Celtics vs Detroit Pistons20:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/celtics-pistons-live-streaming-731402784"
+            "text": "Miami Heat vs Chicago Bulls19:30 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/heat-bulls-live-streaming-731645568"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Milwaukee Bucks vs Golden State Warriors20:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/bucks-warriors-live-streaming-731403216"
+            "text": "Minnesota Timberwolves vs Phoenix Suns20:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/timberwolves-suns-live-streaming-731646000"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Los Angeles Clippers vs Indiana Pacers22:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/nba/clippers-pacers-live-streaming-731403648"
+            "text": "New Orleans Pelicans vs Memphis Grizzlies20:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/pelicans-grizzlies-live-streaming-731646432"
         },
         {
-            "source_site": "https://crackstreams.page/cfbstreams/live",
-            "text": "Middle Tennessee Blue Raiders vs Appalachian State Mountaineers11:00 ET - Dec/21/2026",
-            "href": "https://crackstreams.page/live/cfb/middle-tennessee-appalachian-st-live-streaming-736496496"
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "San Antonio Spurs vs Milwaukee Bucks20:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/spurs-bucks-live-streaming-731646864"
+        },
+        {
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "Los Angeles Lakers vs Indiana Pacers22:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/lakers-pacers-live-streaming-731647296"
+        },
+        {
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "Los Angeles Clippers vs Denver Nuggets22:30 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/nba/clippers-nuggets-live-streaming-731647728"
         },
         {
             "source_site": "https://crackstreams.page/cfbstreams/live",
@@ -182,33 +267,123 @@
         },
         {
             "source_site": "https://crackstreams.page/ncaabstreams/live",
-            "text": "Colorado State Rams vs Florida Atlantic Owls18:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/ncaa/colorado-st-fl-atlantic-live-streaming-731587248"
+            "text": "Michigan Wolverines vs Detroit Titans16:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/michigan-detroit-live-streaming-731709504"
         },
         {
             "source_site": "https://crackstreams.page/ncaabstreams/live",
-            "text": "Arizona State Sun Devils vs San Diego Toreros19:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/ncaa/arizona-state-sd-toreros-live-streaming-731588112"
+            "text": "San Francisco Dons vs Tulsa Golden Hurricane16:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/san-francisco-tulsa-live-streaming-731709936"
         },
         {
             "source_site": "https://crackstreams.page/ncaabstreams/live",
-            "text": "Missouri Tigers vs Illinois Fighting Illini19:30 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/ncaa/missouri-illinois-live-streaming-731588976"
+            "text": "Vanderbilt Commodores vs Wisconsin-Milwaukee Panthers17:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/vanderbilt-wisconsin-milwaukee-live-streaming-731710800"
         },
         {
             "source_site": "https://crackstreams.page/ncaabstreams/live",
-            "text": "Loyola Chicago Ramblers vs Nevada Wolf Pack20:30 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live/ncaa/loyola-chicago-nevada-live-streaming-731589408"
+            "text": "Iowa State Cyclones vs Northern Arizona Lumberjacks18:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/iowa-state-northern-arizona-live-streaming-731711232"
         },
         {
-            "source_site": "https://crackstreams.page/mmastreams/live",
-            "text": "Bahamondes vs Covington19:00 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live-event/bahamondes-vs-covington-live-stream"
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Purdue Boilermakers vs California Baptist Lancers18:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/purdue-california-baptist-live-streaming-731712096"
         },
         {
-            "source_site": "https://crackstreams.page/boxingstreams/live",
-            "text": "Miller vs Yoka12:30 ET - Dec/20/2026",
-            "href": "https://crackstreams.page/live-event/miller-vs-yoka-live-stream"
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Virginia Tech Hokies vs Virginia Military Keydets18:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/virginia-tech-virginia-military-live-streaming-731712528"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Utah State Aggies vs George Washington Revolutionaries18:30 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/utah-state-g-washington-live-streaming-731712960"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Duke Blue Devils vs Texas Tech Red Raiders19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/duke-texas-tech-live-streaming-731713392"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Florida Gators vs Florida A&M Rattlers19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/florida-florida-am-live-streaming-731713824"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Iowa Hawkeyes vs Alabama Crimson Tide19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/iowa-hawkeyes-alabama-live-streaming-731715552"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "North Alabama Lions vs West Florida Argonauts19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/north-alabama-lions-west-florida-argonauts-live-streaming-731716416"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Northern Iowa Panthers vs Bradley Braves19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/northern-iowa-bradley-live-streaming-731716848"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Pepperdine Waves vs Quinnipiac Bobcats19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/pepperdine-quinnipiac-live-streaming-731717280"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Pittsburgh Panthers vs Cleveland State Vikings19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/pittsburgh-cleveland-live-streaming-731717712"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Richmond Spiders vs Lafayette College Leopards19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/richmond-lafayette-live-streaming-731718144"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Stetson Hatters vs Tarleton State Texans19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/stetson-tarleton-st-live-streaming-731718576"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "West Georgia Wolves vs Queens Royals19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/west-georgia-wolves-queens-live-streaming-731719008"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "West Virginia Mountaineers vs South Carolina State Bulldogs19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/west-virginia-south-carolina-st-live-streaming-731719440"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Wichita State Shockers vs Jacksonville State Gamecocks19:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/wichita-state-jsu-live-streaming-731719872"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "North Carolina Tar Heels vs Citadel Bulldogs20:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/north-carolina-citadel-live-streaming-731722464"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Texas A&M-Corpus Christi Islanders vs Stephen F Austin Lumberjacks20:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/texas-am-cc-sfa-lumberjacks-live-streaming-731723328"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Texas Longhorns vs Prairie View A&M Panthers20:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/texas-prairie-view-am-live-streaming-731723760"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Arizona Wildcats vs Northern Illinois Huskies21:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/arizona-northern-illinois-live-streaming-731724192"
+        },
+        {
+            "source_site": "https://crackstreams.page/ncaabstreams/live",
+            "text": "Illinois State Redbirds vs Belmont Bruins21:00 ET - Dec/21/2026",
+            "href": "https://crackstreams.page/live/ncaa/illinois-state-belmont-live-streaming-731724624"
         },
         {
             "source_site": "https://crackstreams.page/boxingstreams/live",

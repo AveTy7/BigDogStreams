@@ -2,47 +2,82 @@
     "links": [
         {
             "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "In ProgressNFL NetworkNFLLIVE",
-            "href": "https://isportsurge.ws/event/nfl/nfl-network-live-streaming-links"
+            "text": "2 hours from nowIndianapolis ColtsCincinnati BengalsNFL2 hours from now",
+            "href": "https://isportsurge.ws/watch/nfl/indianapolis-colts-cincinnati-bengals/449502172"
         },
         {
             "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "In ProgressChicago BearsGreen Bay PackersNFLLIVE",
-            "href": "https://isportsurge.ws/watch/nfl/green-bay-packers-chicago-bears/449498668"
-        },
-        {
-            "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "1 hour from nowDenver BroncosBuffalo BillsNFL1 hour from now",
-            "href": "https://isportsurge.ws/watch/nfl/denver-broncos-buffalo-bills/449498960"
-        },
-        {
-            "source_site": "https://isportsurge.ws/nfl/livestreams3",
-            "text": "4 hours from nowSeattle SeahawksLos Angeles RamsNFL4 hours from now",
-            "href": "https://isportsurge.ws/watch/nfl/seattle-seahawks-los-angeles-rams/449499252"
+            "text": "5 hours from nowMinnesota VikingsWashington CommandersNFL5 hours from now",
+            "href": "https://isportsurge.ws/watch/nfl/washington-commanders-minnesota-vikings/449502464"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "In ProgressBoston CelticsMiami HeatNBALIVE",
-            "href": "https://isportsurge.ws/watch/nba/miami-heat-boston-celtics/500121540"
+            "text": "In ProgressWashington WizardsPortland Trail BlazersNBALIVE",
+            "href": "https://isportsurge.ws/watch/nba/washington-wizards-portland-trail-blazers/500579396"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "1 hour from nowLos Angeles LakersPhiladelphia 76ersNBA1 hour from now",
-            "href": "https://isportsurge.ws/watch/nba/los-angeles-lakers-philadelphia-76ers/500121832"
+            "text": "1 hour from nowAtlanta HawksCharlotte HornetsNBA1 hour from now",
+            "href": "https://isportsurge.ws/watch/nba/charlotte-hornets-atlanta-hawks/500579688"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "4 hours from nowMinnesota TimberwolvesOklahoma City ThunderNBA4 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/minnesota-timberwolves-oklahoma-city-thunder/500122124"
+            "text": "2 hours from nowUtah JazzIndiana PacersNBA2 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/utah-jazz-indiana-pacers/500579980"
         },
         {
             "source_site": "https://isportsurge.ws/nba/livestreams3",
-            "text": "7 hours from nowGolden State WarriorsDenver NuggetsNBA7 hours from now",
-            "href": "https://isportsurge.ws/watch/nba/golden-state-warriors-denver-nuggets/500122416"
+            "text": "3 hours from nowBrooklyn NetsNew Orleans PelicansNBA3 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/new-orleans-pelicans-brooklyn-nets/500580272"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "4 hours from nowOrlando MagicToronto RaptorsNBA4 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/orlando-magic-toronto-raptors/500580564"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "5 hours from nowChicago BullsDetroit PistonsNBA5 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/detroit-pistons-chicago-bulls/500580856"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "5 hours from nowDallas MavericksPhoenix SunsNBA5 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/phoenix-suns-dallas-mavericks/500581148"
+        },
+        {
+            "source_site": "https://isportsurge.ws/nba/livestreams3",
+            "text": "8 hours from nowLos Angeles ClippersMemphis GrizzliesNBA8 hours from now",
+            "href": "https://isportsurge.ws/watch/nba/los-angeles-clippers-memphis-grizzlies/500581440"
+        },
+        {
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "In ProgressPittsburghJames MadisonCFBLIVE",
+            "href": "https://isportsurge.ws/watch/cfb/james-madison-dukes-pittsburgh-panthers/500571512"
+        },
+        {
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "In ProgressNorthwesternVirginiaCFBLIVE",
+            "href": "https://isportsurge.ws/watch/cfb/virginia-cavaliers-northwestern-wildcats/500571220"
+        },
+        {
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "1 hour from nowNorth CarolinaIllinoisCFB1 hour from now",
+            "href": "https://isportsurge.ws/watch/cfb/north-carolina-tar-heels-illinois-fighting-illini/500571804"
+        },
+        {
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "3 hours from nowCentral MichiganMarshallCFB3 hours from now",
+            "href": "https://isportsurge.ws/watch/cfb/central-michigan-chippewas-marshall-thundering-herd/500572096"
+        },
+        {
+            "source_site": "https://isportsurge.ws/cfb/livestreams2",
+            "text": "5 hours from nowUCFMinnesotaCFB5 hours from now",
+            "href": "https://isportsurge.ws/watch/cfb/minnesota-golden-gophers-ucf-knights/500572388"
         },
         {
             "source_site": "https://isportsurge.ws/boxing/livestreams3",
-            "text": "5 days from nowDaiya Kira vs Jean Carlos VargasBoxing5 days from now",
+            "text": "4 days from nowDaiya Kira vs Jean Carlos VargasBoxing4 days from now",
             "href": "https://isportsurge.ws/event/boxing/daiya-kira-vs-jean-carlos-vargas-live-streaming-links"
         },
         {
@@ -52,43 +87,53 @@
         },
         {
             "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "NFL Network08:00 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live-event/nfl-network-live-stream"
+            "text": "Indianapolis Colts vs Cincinnati Bengals16:30 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nfl/colts-bengals-live-streaming-665016912"
         },
         {
             "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Chicago Bears vs Green Bay Packers13:00 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nfl/bears-packers-live-streaming-665011728"
-        },
-        {
-            "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Denver Broncos vs Buffalo Bills16:30 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nfl/broncos-bills-live-streaming-665012160"
-        },
-        {
-            "source_site": "https://crackstreams.page/nflstreams/live",
-            "text": "Seattle Seahawks vs Los Angeles Rams20:15 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nfl/seahawks-rams-live-streaming-665012592"
+            "text": "Minnesota Vikings vs Washington Commanders20:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nfl/vikings-commanders-live-streaming-665017344"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Boston Celtics vs Miami Heat14:30 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nba/celtics-heat-live-streaming-739905840"
+            "text": "Washington Wizards vs Portland Trail Blazers13:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/wizards-trail-blazers-live-streaming-740583216"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Los Angeles Lakers vs Philadelphia 76ers17:00 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nba/lakers-76ers-live-streaming-739906272"
+            "text": "Atlanta Hawks vs Charlotte Hornets15:30 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/hawks-hornets-live-streaming-740583648"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Minnesota Timberwolves vs Oklahoma City Thunder20:00 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nba/timberwolves-thunder-live-streaming-739906704"
+            "text": "Utah Jazz vs Indiana Pacers17:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/jazz-pacers-live-streaming-740584080"
         },
         {
             "source_site": "https://crackstreams.page/nbastreams/live1",
-            "text": "Golden State Warriors vs Denver Nuggets22:30 ET - Dec/25/2026",
-            "href": "https://crackstreams.page/live/nba/warriors-nuggets-live-streaming-739907136"
+            "text": "Brooklyn Nets vs New Orleans Pelicans18:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/nets-pelicans-live-streaming-740584512"
+        },
+        {
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "Orlando Magic vs Toronto Raptors19:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/magic-raptors-live-streaming-740584944"
+        },
+        {
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "Chicago Bulls vs Detroit Pistons20:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/bulls-pistons-live-streaming-740585376"
+        },
+        {
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "Dallas Mavericks vs Phoenix Suns20:00 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/mavericks-suns-live-streaming-740585808"
+        },
+        {
+            "source_site": "https://crackstreams.page/nbastreams/live1",
+            "text": "Los Angeles Clippers vs Memphis Grizzlies22:30 ET - Dec/26/2026",
+            "href": "https://crackstreams.page/live/nba/clippers-grizzlies-live-streaming-740586240"
         },
         {
             "source_site": "https://crackstreams.page/cfbstreams/live",

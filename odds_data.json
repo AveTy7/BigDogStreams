@@ -52,7 +52,7 @@
         "source": "NFL",
         "team": "Miami Dolphins",
         "opponent": "Buffalo Bills",
-        "spread": 16.5,
+        "spread": 15.5,
         "commence_time": "2027-01-03T18:01:00Z"
     },
     {
@@ -60,7 +60,7 @@
         "source": "NFL",
         "team": "Buffalo Bills",
         "opponent": "Miami Dolphins",
-        "spread": -16.5,
+        "spread": -15.5,
         "commence_time": "2027-01-03T18:01:00Z"
     },
     {
@@ -180,7 +180,7 @@
         "source": "NFL",
         "team": "Chicago Bears",
         "opponent": "Detroit Lions",
-        "spread": -5.5,
+        "spread": -6.0,
         "commence_time": "2027-01-03T21:26:00Z"
     },
     {
@@ -188,7 +188,7 @@
         "source": "NFL",
         "team": "Detroit Lions",
         "opponent": "Chicago Bears",
-        "spread": 5.5,
+        "spread": 6.0,
         "commence_time": "2027-01-03T21:26:00Z"
     },
     {
@@ -242,53 +242,37 @@
     {
         "id": 31,
         "source": "NCAAF",
-        "team": "Georgia Bulldogs",
-        "opponent": "BYU Cougars",
-        "spread": -18.5,
-        "commence_time": "2027-01-01T21:11:03Z"
+        "team": "Wisconsin Badgers",
+        "opponent": "Oklahoma Sooners",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T17:07:00Z"
     },
     {
         "id": 32,
         "source": "NCAAF",
-        "team": "BYU Cougars",
-        "opponent": "Georgia Bulldogs",
-        "spread": 18.5,
-        "commence_time": "2027-01-01T21:11:03Z"
+        "team": "Oklahoma Sooners",
+        "opponent": "Wisconsin Badgers",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T17:07:00Z"
     },
     {
         "id": 33,
         "source": "NCAAF",
-        "team": "Wisconsin Badgers",
-        "opponent": "Oklahoma Sooners",
-        "spread": 2.5,
-        "commence_time": "2027-01-02T17:00:00Z"
+        "team": "Louisiana Tech Bulldogs",
+        "opponent": "Memphis Tigers",
+        "spread": 16.5,
+        "commence_time": "2027-01-02T21:00:00Z"
     },
     {
         "id": 34,
         "source": "NCAAF",
-        "team": "Oklahoma Sooners",
-        "opponent": "Wisconsin Badgers",
-        "spread": -2.5,
-        "commence_time": "2027-01-02T17:00:00Z"
+        "team": "Memphis Tigers",
+        "opponent": "Louisiana Tech Bulldogs",
+        "spread": -16.5,
+        "commence_time": "2027-01-02T21:00:00Z"
     },
     {
         "id": 35,
-        "source": "NCAAF",
-        "team": "Louisiana Tech Bulldogs",
-        "opponent": "Memphis Tigers",
-        "spread": 11.5,
-        "commence_time": "2027-01-02T21:00:00Z"
-    },
-    {
-        "id": 36,
-        "source": "NCAAF",
-        "team": "Memphis Tigers",
-        "opponent": "Louisiana Tech Bulldogs",
-        "spread": -11.5,
-        "commence_time": "2027-01-02T21:00:00Z"
-    },
-    {
-        "id": 37,
         "source": "NCAAF",
         "team": "Wake Forest Demon Deacons",
         "opponent": "Texas Longhorns",
@@ -296,7 +280,7 @@
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 38,
+        "id": 36,
         "source": "NCAAF",
         "team": "Texas Longhorns",
         "opponent": "Wake Forest Demon Deacons",
@@ -304,55 +288,87 @@
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 39,
+        "id": 37,
         "source": "NCAAF",
         "team": "North Dakota State Bison",
         "opponent": "Ohio Bobcats",
-        "spread": -10.5,
+        "spread": -7.5,
         "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 38,
+        "source": "NCAAF",
+        "team": "Ohio Bobcats",
+        "opponent": "North Dakota State Bison",
+        "spread": 7.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 39,
+        "source": "NCAAF",
+        "team": "LSU Tigers",
+        "opponent": "Iowa State Cyclones",
+        "spread": -3.5,
+        "commence_time": "2027-01-03T00:50:00Z"
     },
     {
         "id": 40,
         "source": "NCAAF",
-        "team": "Ohio Bobcats",
-        "opponent": "North Dakota State Bison",
-        "spread": 10.5,
-        "commence_time": "2027-01-02T21:30:00Z"
+        "team": "Iowa State Cyclones",
+        "opponent": "LSU Tigers",
+        "spread": 3.5,
+        "commence_time": "2027-01-03T00:50:00Z"
     },
     {
         "id": 41,
         "source": "NCAAF",
-        "team": "LSU Tigers",
-        "opponent": "Iowa State Cyclones",
-        "spread": -6.5,
-        "commence_time": "2027-01-03T00:50:00Z"
+        "team": "Georgia Bulldogs",
+        "opponent": "Texas Longhorns",
+        "spread": -10.0,
+        "commence_time": "2027-01-15T00:30:00Z"
     },
     {
         "id": 42,
         "source": "NCAAF",
-        "team": "Iowa State Cyclones",
-        "opponent": "LSU Tigers",
-        "spread": 6.5,
-        "commence_time": "2027-01-03T00:50:00Z"
+        "team": "Texas Longhorns",
+        "opponent": "Georgia Bulldogs",
+        "spread": 10.0,
+        "commence_time": "2027-01-15T00:30:00Z"
     },
     {
         "id": 43,
         "source": "NCAAF",
-        "team": "Utah Utes",
-        "opponent": "Notre Dame Fighting Irish",
-        "spread": 6.5,
-        "commence_time": "2027-01-16T00:30:00Z"
+        "team": "Georgia Bulldogs",
+        "opponent": "Wake Forest Demon Deacons",
+        "spread": -13.5,
+        "commence_time": "2027-01-15T00:31:00Z"
     },
     {
         "id": 44,
         "source": "NCAAF",
-        "team": "Notre Dame Fighting Irish",
-        "opponent": "Utah Utes",
-        "spread": -6.5,
-        "commence_time": "2027-01-16T00:30:00Z"
+        "team": "Wake Forest Demon Deacons",
+        "opponent": "Georgia Bulldogs",
+        "spread": 13.5,
+        "commence_time": "2027-01-15T00:31:00Z"
     },
     {
         "id": 45,
+        "source": "NCAAF",
+        "team": "Utah Utes",
+        "opponent": "Notre Dame Fighting Irish",
+        "spread": 5.5,
+        "commence_time": "2027-01-16T00:30:00Z"
+    },
+    {
+        "id": 46,
+        "source": "NCAAF",
+        "team": "Notre Dame Fighting Irish",
+        "opponent": "Utah Utes",
+        "spread": -5.5,
+        "commence_time": "2027-01-16T00:30:00Z"
+    },
+    {
+        "id": 47,
         "source": "NCAAF FCS",
         "team": "Montana State Bobcats",
         "opponent": "South Dakota State Jackrabbits",
@@ -360,7 +376,7 @@
         "commence_time": "2027-01-12T00:31:00Z"
     },
     {
-        "id": 46,
+        "id": 48,
         "source": "NCAAF FCS",
         "team": "South Dakota State Jackrabbits",
         "opponent": "Montana State Bobcats",
@@ -368,327 +384,87 @@
         "commence_time": "2027-01-12T00:31:00Z"
     },
     {
-        "id": 47,
-        "source": "CBK",
-        "team": "Siena Saints",
-        "opponent": "Iona Gaels",
-        "spread": -13.5,
-        "commence_time": "2027-01-01T20:03:18Z"
-    },
-    {
-        "id": 48,
-        "source": "CBK",
-        "team": "Iona Gaels",
-        "opponent": "Siena Saints",
-        "spread": 13.5,
-        "commence_time": "2027-01-01T20:03:18Z"
-    },
-    {
         "id": 49,
         "source": "CBK",
-        "team": "Radford Highlanders",
-        "opponent": "Presbyterian Blue Hose",
+        "team": "Appalachian St Mountaineers",
+        "opponent": "South Alabama Jaguars",
         "spread": -1.5,
-        "commence_time": "2027-01-01T21:01:09Z"
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 50,
         "source": "CBK",
-        "team": "Presbyterian Blue Hose",
-        "opponent": "Radford Highlanders",
+        "team": "South Alabama Jaguars",
+        "opponent": "Appalachian St Mountaineers",
         "spread": 1.5,
-        "commence_time": "2027-01-01T21:01:09Z"
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 51,
         "source": "CBK",
-        "team": "Murray St Racers",
-        "opponent": "Drake Bulldogs",
-        "spread": -12.5,
-        "commence_time": "2027-01-01T21:03:23Z"
+        "team": "NC State Wolfpack",
+        "opponent": "Clemson Tigers",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 52,
         "source": "CBK",
-        "team": "Drake Bulldogs",
-        "opponent": "Murray St Racers",
-        "spread": 12.5,
-        "commence_time": "2027-01-01T21:03:23Z"
+        "team": "Clemson Tigers",
+        "opponent": "NC State Wolfpack",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 53,
         "source": "CBK",
-        "team": "Belmont Bruins",
-        "opponent": "UIC Flames",
-        "spread": 1.5,
-        "commence_time": "2027-01-01T22:00:00Z"
+        "team": "Coastal Carolina Chanticleers",
+        "opponent": "UL Monroe Warhawks",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 54,
         "source": "CBK",
-        "team": "UIC Flames",
-        "opponent": "Belmont Bruins",
-        "spread": -1.5,
-        "commence_time": "2027-01-01T22:00:00Z"
+        "team": "UL Monroe Warhawks",
+        "opponent": "Coastal Carolina Chanticleers",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 55,
         "source": "CBK",
-        "team": "Longwood Lancers",
-        "opponent": "Charleston Southern Buccaneers",
-        "spread": -4.5,
-        "commence_time": "2027-01-01T22:00:00Z"
+        "team": "Lafayette Leopards",
+        "opponent": "Colgate Raiders",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 56,
         "source": "CBK",
-        "team": "Charleston Southern Buccaneers",
-        "opponent": "Longwood Lancers",
-        "spread": 4.5,
-        "commence_time": "2027-01-01T22:00:00Z"
+        "team": "Colgate Raiders",
+        "opponent": "Lafayette Leopards",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 57,
         "source": "CBK",
-        "team": "Rider Broncs",
-        "opponent": "Fairfield Stags",
-        "spread": 9.0,
-        "commence_time": "2027-01-02T00:00:00Z"
+        "team": "Ole Miss Rebels",
+        "opponent": "Georgia Bulldogs",
+        "spread": -12.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 58,
         "source": "CBK",
-        "team": "Fairfield Stags",
-        "opponent": "Rider Broncs",
-        "spread": -9.0,
-        "commence_time": "2027-01-02T00:00:00Z"
+        "team": "Georgia Bulldogs",
+        "opponent": "Ole Miss Rebels",
+        "spread": 12.5,
+        "commence_time": "2027-01-02T18:00:00Z"
     },
     {
         "id": 59,
-        "source": "CBK",
-        "team": "Iowa State Cyclones",
-        "opponent": "Arizona Wildcats",
-        "spread": -4.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 60,
-        "source": "CBK",
-        "team": "Arizona Wildcats",
-        "opponent": "Iowa State Cyclones",
-        "spread": 4.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 61,
-        "source": "CBK",
-        "team": "Baylor Bears",
-        "opponent": "Kansas St Wildcats",
-        "spread": -14.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 62,
-        "source": "CBK",
-        "team": "Kansas St Wildcats",
-        "opponent": "Baylor Bears",
-        "spread": 14.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 63,
-        "source": "CBK",
-        "team": "Campbell Fighting Camels",
-        "opponent": "Towson Tigers",
-        "spread": -1.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 64,
-        "source": "CBK",
-        "team": "Towson Tigers",
-        "opponent": "Campbell Fighting Camels",
-        "spread": 1.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 65,
-        "source": "CBK",
-        "team": "Cincinnati Bearcats",
-        "opponent": "Texas Tech Red Raiders",
-        "spread": -1.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 66,
-        "source": "CBK",
-        "team": "Texas Tech Red Raiders",
-        "opponent": "Cincinnati Bearcats",
-        "spread": 1.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 67,
-        "source": "CBK",
-        "team": "Syracuse Orange",
-        "opponent": "Georgia Tech Yellow Jackets",
-        "spread": -16.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 68,
-        "source": "CBK",
-        "team": "Georgia Tech Yellow Jackets",
-        "opponent": "Syracuse Orange",
-        "spread": 16.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 69,
-        "source": "CBK",
-        "team": "Iowa Hawkeyes",
-        "opponent": "Ohio State Buckeyes",
-        "spread": -3.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 70,
-        "source": "CBK",
-        "team": "Ohio State Buckeyes",
-        "opponent": "Iowa Hawkeyes",
-        "spread": 3.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 71,
-        "source": "CBK",
-        "team": "Purdue Boilermakers",
-        "opponent": "Rutgers Scarlet Knights",
-        "spread": -7.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 72,
-        "source": "CBK",
-        "team": "Rutgers Scarlet Knights",
-        "opponent": "Purdue Boilermakers",
-        "spread": 7.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 73,
-        "source": "CBK",
-        "team": "Xavier Musketeers",
-        "opponent": "Seton Hall Pirates",
-        "spread": -8.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 74,
-        "source": "CBK",
-        "team": "Seton Hall Pirates",
-        "opponent": "Xavier Musketeers",
-        "spread": 8.5,
-        "commence_time": "2027-01-02T17:00:00Z"
-    },
-    {
-        "id": 75,
-        "source": "CBK",
-        "team": "VCU Rams",
-        "opponent": "Duquesne Dukes",
-        "spread": -13.5,
-        "commence_time": "2027-01-02T17:30:00Z"
-    },
-    {
-        "id": 76,
-        "source": "CBK",
-        "team": "Duquesne Dukes",
-        "opponent": "VCU Rams",
-        "spread": 13.5,
-        "commence_time": "2027-01-02T17:30:00Z"
-    },
-    {
-        "id": 77,
-        "source": "CBK",
-        "team": "Appalachian St Mountaineers",
-        "opponent": "South Alabama Jaguars",
-        "spread": -5.0,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 78,
-        "source": "CBK",
-        "team": "South Alabama Jaguars",
-        "opponent": "Appalachian St Mountaineers",
-        "spread": 5.0,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 79,
-        "source": "CBK",
-        "team": "The Citadel Bulldogs",
-        "opponent": "Chattanooga Mocs",
-        "spread": 8.5,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 80,
-        "source": "CBK",
-        "team": "Chattanooga Mocs",
-        "opponent": "The Citadel Bulldogs",
-        "spread": -8.5,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 81,
-        "source": "CBK",
-        "team": "NC State Wolfpack",
-        "opponent": "Clemson Tigers",
-        "spread": -7.5,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 82,
-        "source": "CBK",
-        "team": "Clemson Tigers",
-        "opponent": "NC State Wolfpack",
-        "spread": 7.5,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 83,
-        "source": "CBK",
-        "team": "Coastal Carolina Chanticleers",
-        "opponent": "UL Monroe Warhawks",
-        "spread": -7.0,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 84,
-        "source": "CBK",
-        "team": "UL Monroe Warhawks",
-        "opponent": "Coastal Carolina Chanticleers",
-        "spread": 7.0,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 85,
-        "source": "CBK",
-        "team": "Ole Miss Rebels",
-        "opponent": "Georgia Bulldogs",
-        "spread": -8.5,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 86,
-        "source": "CBK",
-        "team": "Georgia Bulldogs",
-        "opponent": "Ole Miss Rebels",
-        "spread": 8.5,
-        "commence_time": "2027-01-02T18:00:00Z"
-    },
-    {
-        "id": 87,
         "source": "CBK",
         "team": "Georgia St Panthers",
         "opponent": "Louisiana Ragin' Cajuns",
@@ -696,7 +472,7 @@
         "commence_time": "2027-01-02T18:00:00Z"
     },
     {
-        "id": 88,
+        "id": 60,
         "source": "CBK",
         "team": "Louisiana Ragin' Cajuns",
         "opponent": "Georgia St Panthers",
@@ -704,51 +480,275 @@
         "commence_time": "2027-01-02T18:00:00Z"
     },
     {
-        "id": 89,
+        "id": 61,
+        "source": "CBK",
+        "team": "LIU Sharks",
+        "opponent": "Le Moyne Dolphins",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T18:00:00Z"
+    },
+    {
+        "id": 62,
+        "source": "CBK",
+        "team": "Le Moyne Dolphins",
+        "opponent": "LIU Sharks",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T18:00:00Z"
+    },
+    {
+        "id": 63,
+        "source": "CBK",
+        "team": "UMBC Retrievers",
+        "opponent": "NJIT Highlanders",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T18:00:00Z"
+    },
+    {
+        "id": 64,
+        "source": "CBK",
+        "team": "NJIT Highlanders",
+        "opponent": "UMBC Retrievers",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T18:00:00Z"
+    },
+    {
+        "id": 65,
+        "source": "CBK",
+        "team": "New Haven Chargers",
+        "opponent": "Mercyhurst Lakers",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T18:00:04Z"
+    },
+    {
+        "id": 66,
+        "source": "CBK",
+        "team": "Mercyhurst Lakers",
+        "opponent": "New Haven Chargers",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T18:00:04Z"
+    },
+    {
+        "id": 67,
         "source": "CBK",
         "team": "Western Carolina Catamounts",
         "opponent": "VMI Keydets",
-        "spread": -7.0,
-        "commence_time": "2027-01-02T18:00:00Z"
+        "spread": -10.5,
+        "commence_time": "2027-01-02T18:02:40Z"
+    },
+    {
+        "id": 68,
+        "source": "CBK",
+        "team": "VMI Keydets",
+        "opponent": "Western Carolina Catamounts",
+        "spread": 10.5,
+        "commence_time": "2027-01-02T18:02:40Z"
+    },
+    {
+        "id": 69,
+        "source": "CBK",
+        "team": "The Citadel Bulldogs",
+        "opponent": "Chattanooga Mocs",
+        "spread": 13.5,
+        "commence_time": "2027-01-02T18:03:19Z"
+    },
+    {
+        "id": 70,
+        "source": "CBK",
+        "team": "Chattanooga Mocs",
+        "opponent": "The Citadel Bulldogs",
+        "spread": -13.5,
+        "commence_time": "2027-01-02T18:03:19Z"
+    },
+    {
+        "id": 71,
+        "source": "CBK",
+        "team": "Kansas Jayhawks",
+        "opponent": "West Virginia Mountaineers",
+        "spread": -18.5,
+        "commence_time": "2027-01-02T18:37:41Z"
+    },
+    {
+        "id": 72,
+        "source": "CBK",
+        "team": "West Virginia Mountaineers",
+        "opponent": "Kansas Jayhawks",
+        "spread": 18.5,
+        "commence_time": "2027-01-02T18:37:41Z"
+    },
+    {
+        "id": 73,
+        "source": "CBK",
+        "team": "Akron Zips",
+        "opponent": "Western Michigan Broncos",
+        "spread": -10.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 74,
+        "source": "CBK",
+        "team": "Western Michigan Broncos",
+        "opponent": "Akron Zips",
+        "spread": 10.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 75,
+        "source": "CBK",
+        "team": "West Florida Argonauts",
+        "opponent": "Austin Peay Governors",
+        "spread": 13.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 76,
+        "source": "CBK",
+        "team": "Austin Peay Governors",
+        "opponent": "West Florida Argonauts",
+        "spread": -13.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 77,
+        "source": "CBK",
+        "team": "Bellarmine Knights",
+        "opponent": "West Georgia Wolves",
+        "spread": -10.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 78,
+        "source": "CBK",
+        "team": "West Georgia Wolves",
+        "opponent": "Bellarmine Knights",
+        "spread": 10.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 79,
+        "source": "CBK",
+        "team": "Binghamton Bearcats",
+        "opponent": "Vermont Catamounts",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 80,
+        "source": "CBK",
+        "team": "Vermont Catamounts",
+        "opponent": "Binghamton Bearcats",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 81,
+        "source": "CBK",
+        "team": "Lehigh Mountain Hawks",
+        "opponent": "Boston Univ. Terriers",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 82,
+        "source": "CBK",
+        "team": "Boston Univ. Terriers",
+        "opponent": "Lehigh Mountain Hawks",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 83,
+        "source": "CBK",
+        "team": "Bowling Green Falcons",
+        "opponent": "Ohio Bobcats",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 84,
+        "source": "CBK",
+        "team": "Ohio Bobcats",
+        "opponent": "Bowling Green Falcons",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 85,
+        "source": "CBK",
+        "team": "Navy Midshipmen",
+        "opponent": "Bucknell Bison",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 86,
+        "source": "CBK",
+        "team": "Bucknell Bison",
+        "opponent": "Navy Midshipmen",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 87,
+        "source": "CBK",
+        "team": "Kent State Golden Flashes",
+        "opponent": "Buffalo Bulls",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 88,
+        "source": "CBK",
+        "team": "Buffalo Bulls",
+        "opponent": "Kent State Golden Flashes",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 89,
+        "source": "CBK",
+        "team": "Chicago St Cougars",
+        "opponent": "Central Connecticut St Blue Devils",
+        "spread": 7.5,
+        "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 90,
         "source": "CBK",
-        "team": "VMI Keydets",
-        "opponent": "Western Carolina Catamounts",
-        "spread": 7.0,
-        "commence_time": "2027-01-02T18:00:00Z"
+        "team": "Central Connecticut St Blue Devils",
+        "opponent": "Chicago St Cougars",
+        "spread": -7.5,
+        "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 91,
         "source": "CBK",
-        "team": "Kansas Jayhawks",
-        "opponent": "West Virginia Mountaineers",
-        "spread": -6.5,
-        "commence_time": "2027-01-02T18:30:00Z"
+        "team": "DePaul Blue Demons",
+        "opponent": "Providence Friars",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 92,
         "source": "CBK",
-        "team": "West Virginia Mountaineers",
-        "opponent": "Kansas Jayhawks",
-        "spread": 6.5,
-        "commence_time": "2027-01-02T18:30:00Z"
+        "team": "Providence Friars",
+        "opponent": "DePaul Blue Demons",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 93,
         "source": "CBK",
-        "team": "DePaul Blue Demons",
-        "opponent": "Providence Friars",
-        "spread": -1.5,
+        "team": "Queens University Royals",
+        "opponent": "Eastern Kentucky Colonels",
+        "spread": -11.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 94,
         "source": "CBK",
-        "team": "Providence Friars",
-        "opponent": "DePaul Blue Demons",
-        "spread": 1.5,
+        "team": "Eastern Kentucky Colonels",
+        "opponent": "Queens University Royals",
+        "spread": 11.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
@@ -756,7 +756,7 @@
         "source": "CBK",
         "team": "Miami (OH) RedHawks",
         "opponent": "Eastern Michigan Eagles",
-        "spread": -8.5,
+        "spread": -19.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
@@ -764,123 +764,331 @@
         "source": "CBK",
         "team": "Eastern Michigan Eagles",
         "opponent": "Miami (OH) RedHawks",
-        "spread": 8.5,
+        "spread": 19.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 97,
         "source": "CBK",
-        "team": "Northern Iowa Panthers",
-        "opponent": "Evansville Purple Aces",
-        "spread": -4.5,
+        "team": "Hofstra Pride",
+        "opponent": "Stony Brook Seawolves",
+        "spread": 13.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 98,
         "source": "CBK",
-        "team": "Evansville Purple Aces",
-        "opponent": "Northern Iowa Panthers",
-        "spread": 4.5,
+        "team": "Stony Brook Seawolves",
+        "opponent": "Hofstra Pride",
+        "spread": -13.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 99,
         "source": "CBK",
-        "team": "Indiana Hoosiers",
-        "opponent": "USC Trojans",
+        "team": "James Madison Dukes",
+        "opponent": "Troy Trojans",
         "spread": -6.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 100,
         "source": "CBK",
-        "team": "USC Trojans",
-        "opponent": "Indiana Hoosiers",
+        "team": "Troy Trojans",
+        "opponent": "James Madison Dukes",
         "spread": 6.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 101,
         "source": "CBK",
-        "team": "Pittsburgh Panthers",
-        "opponent": "Miami Hurricanes",
-        "spread": 5.5,
+        "team": "Kennesaw St Owls",
+        "opponent": "Middle Tennessee Blue Raiders",
+        "spread": -5.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 102,
         "source": "CBK",
-        "team": "Miami Hurricanes",
-        "opponent": "Pittsburgh Panthers",
-        "spread": -5.5,
+        "team": "Middle Tennessee Blue Raiders",
+        "opponent": "Kennesaw St Owls",
+        "spread": 5.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 103,
         "source": "CBK",
-        "team": "Michigan Wolverines",
-        "opponent": "Washington Huskies",
-        "spread": -11.5,
+        "team": "Pittsburgh Panthers",
+        "opponent": "Miami Hurricanes",
+        "spread": 10.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 104,
         "source": "CBK",
-        "team": "Washington Huskies",
-        "opponent": "Michigan Wolverines",
-        "spread": 11.5,
+        "team": "Miami Hurricanes",
+        "opponent": "Pittsburgh Panthers",
+        "spread": -10.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 105,
         "source": "CBK",
-        "team": "Penn State Nittany Lions",
-        "opponent": "Oregon Ducks",
-        "spread": 2.5,
+        "team": "Michigan Wolverines",
+        "opponent": "Washington Huskies",
+        "spread": -15.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 106,
         "source": "CBK",
-        "team": "Oregon Ducks",
-        "opponent": "Penn State Nittany Lions",
-        "spread": -2.5,
+        "team": "Washington Huskies",
+        "opponent": "Michigan Wolverines",
+        "spread": 15.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 107,
         "source": "CBK",
-        "team": "Temple Owls",
-        "opponent": "UTSA Roadrunners",
-        "spread": -12.0,
+        "team": "Norfolk St Spartans",
+        "opponent": "North Carolina Central Eagles",
+        "spread": 4.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 108,
         "source": "CBK",
-        "team": "UTSA Roadrunners",
-        "opponent": "Temple Owls",
-        "spread": 12.0,
+        "team": "North Carolina Central Eagles",
+        "opponent": "Norfolk St Spartans",
+        "spread": -4.5,
         "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 109,
         "source": "CBK",
-        "team": "Duke Blue Devils",
-        "opponent": "California Golden Bears",
-        "spread": -16.5,
-        "commence_time": "2027-01-02T19:15:00Z"
+        "team": "Stetson Hatters",
+        "opponent": "UT-Arlington Mavericks",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 110,
         "source": "CBK",
-        "team": "California Golden Bears",
-        "opponent": "Duke Blue Devils",
-        "spread": 16.5,
-        "commence_time": "2027-01-02T19:15:00Z"
+        "team": "UT-Arlington Mavericks",
+        "opponent": "Stetson Hatters",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T19:00:00Z"
     },
     {
         "id": 111,
+        "source": "CBK",
+        "team": "Stonehill Skyhawks",
+        "opponent": "Wagner Seahawks",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 112,
+        "source": "CBK",
+        "team": "Wagner Seahawks",
+        "opponent": "Stonehill Skyhawks",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 113,
+        "source": "CBK",
+        "team": "Temple Owls",
+        "opponent": "UTSA Roadrunners",
+        "spread": -17.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 114,
+        "source": "CBK",
+        "team": "UTSA Roadrunners",
+        "opponent": "Temple Owls",
+        "spread": 17.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 115,
+        "source": "CBK",
+        "team": "UNC Greensboro Spartans",
+        "opponent": "Wofford Terriers",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 116,
+        "source": "CBK",
+        "team": "Wofford Terriers",
+        "opponent": "UNC Greensboro Spartans",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T19:00:00Z"
+    },
+    {
+        "id": 117,
+        "source": "CBK",
+        "team": "Penn State Nittany Lions",
+        "opponent": "Oregon Ducks",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T19:01:00Z"
+    },
+    {
+        "id": 118,
+        "source": "CBK",
+        "team": "Oregon Ducks",
+        "opponent": "Penn State Nittany Lions",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T19:01:00Z"
+    },
+    {
+        "id": 119,
+        "source": "CBK",
+        "team": "UAB Blazers",
+        "opponent": "East Carolina Pirates",
+        "spread": -9.5,
+        "commence_time": "2027-01-02T19:02:00Z"
+    },
+    {
+        "id": 120,
+        "source": "CBK",
+        "team": "East Carolina Pirates",
+        "opponent": "UAB Blazers",
+        "spread": 9.5,
+        "commence_time": "2027-01-02T19:02:00Z"
+    },
+    {
+        "id": 121,
+        "source": "CBK",
+        "team": "American Eagles",
+        "opponent": "Holy Cross Crusaders",
+        "spread": -5.5,
+        "commence_time": "2027-01-02T19:02:10Z"
+    },
+    {
+        "id": 122,
+        "source": "CBK",
+        "team": "Holy Cross Crusaders",
+        "opponent": "American Eagles",
+        "spread": 5.5,
+        "commence_time": "2027-01-02T19:02:10Z"
+    },
+    {
+        "id": 123,
+        "source": "CBK",
+        "team": "Massachusetts Minutemen",
+        "opponent": "Ball State Cardinals",
+        "spread": -7.5,
+        "commence_time": "2027-01-02T19:02:26Z"
+    },
+    {
+        "id": 124,
+        "source": "CBK",
+        "team": "Ball State Cardinals",
+        "opponent": "Massachusetts Minutemen",
+        "spread": 7.5,
+        "commence_time": "2027-01-02T19:02:26Z"
+    },
+    {
+        "id": 125,
+        "source": "CBK",
+        "team": "Northern Iowa Panthers",
+        "opponent": "Evansville Purple Aces",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T19:02:35Z"
+    },
+    {
+        "id": 126,
+        "source": "CBK",
+        "team": "Evansville Purple Aces",
+        "opponent": "Northern Iowa Panthers",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T19:02:35Z"
+    },
+    {
+        "id": 127,
+        "source": "CBK",
+        "team": "Indiana Hoosiers",
+        "opponent": "USC Trojans",
+        "spread": -6.5,
+        "commence_time": "2027-01-02T19:02:38Z"
+    },
+    {
+        "id": 128,
+        "source": "CBK",
+        "team": "USC Trojans",
+        "opponent": "Indiana Hoosiers",
+        "spread": 6.5,
+        "commence_time": "2027-01-02T19:02:38Z"
+    },
+    {
+        "id": 129,
+        "source": "CBK",
+        "team": "Hampton Pirates",
+        "opponent": "Drexel Dragons",
+        "spread": 13.5,
+        "commence_time": "2027-01-02T19:02:58Z"
+    },
+    {
+        "id": 130,
+        "source": "CBK",
+        "team": "Drexel Dragons",
+        "opponent": "Hampton Pirates",
+        "spread": -13.5,
+        "commence_time": "2027-01-02T19:02:58Z"
+    },
+    {
+        "id": 131,
+        "source": "CBK",
+        "team": "Old Dominion Monarchs",
+        "opponent": "Louisiana Tech Bulldogs",
+        "spread": -5.5,
+        "commence_time": "2027-01-02T19:03:19Z"
+    },
+    {
+        "id": 132,
+        "source": "CBK",
+        "team": "Louisiana Tech Bulldogs",
+        "opponent": "Old Dominion Monarchs",
+        "spread": 5.5,
+        "commence_time": "2027-01-02T19:03:19Z"
+    },
+    {
+        "id": 133,
+        "source": "CBK",
+        "team": "William & Mary Tribe",
+        "opponent": "Elon Phoenix",
+        "spread": -7.5,
+        "commence_time": "2027-01-02T19:05:11Z"
+    },
+    {
+        "id": 134,
+        "source": "CBK",
+        "team": "Elon Phoenix",
+        "opponent": "William & Mary Tribe",
+        "spread": 7.5,
+        "commence_time": "2027-01-02T19:05:11Z"
+    },
+    {
+        "id": 135,
+        "source": "CBK",
+        "team": "Duke Blue Devils",
+        "opponent": "California Golden Bears",
+        "spread": -24.5,
+        "commence_time": "2027-01-02T19:15:00Z"
+    },
+    {
+        "id": 136,
+        "source": "CBK",
+        "team": "California Golden Bears",
+        "opponent": "Duke Blue Devils",
+        "spread": 24.5,
+        "commence_time": "2027-01-02T19:15:00Z"
+    },
+    {
+        "id": 137,
         "source": "CBK",
         "team": "Davidson Wildcats",
         "opponent": "Dayton Flyers",
@@ -888,7 +1096,7 @@
         "commence_time": "2027-01-02T19:30:00Z"
     },
     {
-        "id": 112,
+        "id": 138,
         "source": "CBK",
         "team": "Dayton Flyers",
         "opponent": "Davidson Wildcats",
@@ -896,55 +1104,151 @@
         "commence_time": "2027-01-02T19:30:00Z"
     },
     {
-        "id": 113,
+        "id": 139,
+        "source": "CBK",
+        "team": "Central Michigan Chippewas",
+        "opponent": "Toledo Rockets",
+        "spread": 4.0,
+        "commence_time": "2027-01-02T20:00:00Z"
+    },
+    {
+        "id": 140,
+        "source": "CBK",
+        "team": "Toledo Rockets",
+        "opponent": "Central Michigan Chippewas",
+        "spread": -4.0,
+        "commence_time": "2027-01-02T20:00:00Z"
+    },
+    {
+        "id": 141,
+        "source": "CBK",
+        "team": "Georgia Southern Eagles",
+        "opponent": "Southern Miss Golden Eagles",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T20:00:00Z"
+    },
+    {
+        "id": 142,
+        "source": "CBK",
+        "team": "Southern Miss Golden Eagles",
+        "opponent": "Georgia Southern Eagles",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T20:00:00Z"
+    },
+    {
+        "id": 143,
+        "source": "CBK",
+        "team": "Valparaiso Beacons",
+        "opponent": "Southern Illinois Salukis",
+        "spread": -5.0,
+        "commence_time": "2027-01-02T20:00:00Z"
+    },
+    {
+        "id": 144,
+        "source": "CBK",
+        "team": "Southern Illinois Salukis",
+        "opponent": "Valparaiso Beacons",
+        "spread": 5.0,
+        "commence_time": "2027-01-02T20:00:00Z"
+    },
+    {
+        "id": 145,
+        "source": "CBK",
+        "team": "Florida A&M Rattlers",
+        "opponent": "Bethune-Cookman Wildcats",
+        "spread": 16.5,
+        "commence_time": "2027-01-02T20:30:00Z"
+    },
+    {
+        "id": 146,
+        "source": "CBK",
+        "team": "Bethune-Cookman Wildcats",
+        "opponent": "Florida A&M Rattlers",
+        "spread": -16.5,
+        "commence_time": "2027-01-02T20:30:00Z"
+    },
+    {
+        "id": 147,
+        "source": "CBK",
+        "team": "Sam Houston St Bearkats",
+        "opponent": "Florida Int'l Golden Panthers",
+        "spread": -2.0,
+        "commence_time": "2027-01-02T20:30:00Z"
+    },
+    {
+        "id": 148,
+        "source": "CBK",
+        "team": "Florida Int'l Golden Panthers",
+        "opponent": "Sam Houston St Bearkats",
+        "spread": 2.0,
+        "commence_time": "2027-01-02T20:30:00Z"
+    },
+    {
+        "id": 149,
         "source": "CBK",
         "team": "LSU Tigers",
         "opponent": "South Carolina Gamecocks",
-        "spread": -12.5,
+        "spread": -11.5,
         "commence_time": "2027-01-02T20:30:00Z"
     },
     {
-        "id": 114,
+        "id": 150,
         "source": "CBK",
         "team": "South Carolina Gamecocks",
         "opponent": "LSU Tigers",
-        "spread": 12.5,
+        "spread": 11.5,
         "commence_time": "2027-01-02T20:30:00Z"
     },
     {
-        "id": 115,
-        "source": "CBK",
-        "team": "Wake Forest Demon Deacons",
-        "opponent": "Virginia Tech Hokies",
-        "spread": -1.5,
-        "commence_time": "2027-01-02T20:30:00Z"
-    },
-    {
-        "id": 116,
-        "source": "CBK",
-        "team": "Virginia Tech Hokies",
-        "opponent": "Wake Forest Demon Deacons",
-        "spread": 1.5,
-        "commence_time": "2027-01-02T20:30:00Z"
-    },
-    {
-        "id": 117,
+        "id": 151,
         "source": "CBK",
         "team": "Nebraska Cornhuskers",
         "opponent": "Michigan St Spartans",
-        "spread": -3.5,
+        "spread": -4.5,
         "commence_time": "2027-01-02T20:45:00Z"
     },
     {
-        "id": 118,
+        "id": 152,
         "source": "CBK",
         "team": "Michigan St Spartans",
         "opponent": "Nebraska Cornhuskers",
-        "spread": 3.5,
+        "spread": 4.5,
         "commence_time": "2027-01-02T20:45:00Z"
     },
     {
-        "id": 119,
+        "id": 153,
+        "source": "CBK",
+        "team": "Alabama St Hornets",
+        "opponent": "Miss Valley St Delta Devils",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 154,
+        "source": "CBK",
+        "team": "Miss Valley St Delta Devils",
+        "opponent": "Alabama St Hornets",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 155,
+        "source": "CBK",
+        "team": "Alcorn St Braves",
+        "opponent": "Jackson St Tigers",
+        "spread": 4.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 156,
+        "source": "CBK",
+        "team": "Jackson St Tigers",
+        "opponent": "Alcorn St Braves",
+        "spread": -4.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 157,
         "source": "CBK",
         "team": "Arkansas Razorbacks",
         "opponent": "Missouri Tigers",
@@ -952,7 +1256,7 @@
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 120,
+        "id": 158,
         "source": "CBK",
         "team": "Missouri Tigers",
         "opponent": "Arkansas Razorbacks",
@@ -960,23 +1264,135 @@
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 121,
+        "id": 159,
         "source": "CBK",
-        "team": "Boston College Eagles",
-        "opponent": "North Carolina Tar Heels",
-        "spread": 1.5,
+        "team": "Marshall Thundering Herd",
+        "opponent": "Arkansas St Red Wolves",
+        "spread": 1.0,
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 122,
+        "id": 160,
         "source": "CBK",
-        "team": "North Carolina Tar Heels",
-        "opponent": "Boston College Eagles",
+        "team": "Arkansas St Red Wolves",
+        "opponent": "Marshall Thundering Herd",
+        "spread": -1.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 161,
+        "source": "CBK",
+        "team": "Boston College Eagles",
+        "opponent": "North Carolina Tar Heels",
         "spread": -1.5,
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 123,
+        "id": 162,
+        "source": "CBK",
+        "team": "North Carolina Tar Heels",
+        "opponent": "Boston College Eagles",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 163,
+        "source": "CBK",
+        "team": "Bryant Bulldogs",
+        "opponent": "Maine Black Bears",
+        "spread": -9.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 164,
+        "source": "CBK",
+        "team": "Maine Black Bears",
+        "opponent": "Bryant Bulldogs",
+        "spread": 9.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 165,
+        "source": "CBK",
+        "team": "Utah Valley Wolverines",
+        "opponent": "CSU Northridge Matadors",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 166,
+        "source": "CBK",
+        "team": "CSU Northridge Matadors",
+        "opponent": "Utah Valley Wolverines",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 167,
+        "source": "CBK",
+        "team": "Charleston Cougars",
+        "opponent": "North Carolina A&T Aggies",
+        "spread": -12.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 168,
+        "source": "CBK",
+        "team": "North Carolina A&T Aggies",
+        "opponent": "Charleston Cougars",
+        "spread": 12.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 169,
+        "source": "CBK",
+        "team": "La Salle Explorers",
+        "opponent": "Fordham Rams",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 170,
+        "source": "CBK",
+        "team": "Fordham Rams",
+        "opponent": "La Salle Explorers",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 171,
+        "source": "CBK",
+        "team": "Furman Paladins",
+        "opponent": "Tennessee Tech Golden Eagles",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 172,
+        "source": "CBK",
+        "team": "Tennessee Tech Golden Eagles",
+        "opponent": "Furman Paladins",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 173,
+        "source": "CBK",
+        "team": "GW Revolutionaries",
+        "opponent": "Saint Joseph's Hawks",
+        "spread": -8.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 174,
+        "source": "CBK",
+        "team": "Saint Joseph's Hawks",
+        "opponent": "GW Revolutionaries",
+        "spread": 8.0,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 175,
         "source": "CBK",
         "team": "Oklahoma Sooners",
         "opponent": "Kentucky Wildcats",
@@ -984,7 +1400,7 @@
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 124,
+        "id": 176,
         "source": "CBK",
         "team": "Kentucky Wildcats",
         "opponent": "Oklahoma Sooners",
@@ -992,55 +1408,519 @@
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 125,
+        "id": 177,
+        "source": "CBK",
+        "team": "Morgan St Bears",
+        "opponent": "Maryland-Eastern Shore Hawks",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 178,
+        "source": "CBK",
+        "team": "Maryland-Eastern Shore Hawks",
+        "opponent": "Morgan St Bears",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 179,
+        "source": "CBK",
+        "team": "New Mexico St Aggies",
+        "opponent": "Missouri St Bears",
+        "spread": -10.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 180,
+        "source": "CBK",
+        "team": "Missouri St Bears",
+        "opponent": "New Mexico St Aggies",
+        "spread": 10.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 181,
+        "source": "CBK",
+        "team": "Montana Grizzlies",
+        "opponent": "Portland St Vikings",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 182,
+        "source": "CBK",
+        "team": "Portland St Vikings",
+        "opponent": "Montana Grizzlies",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 183,
+        "source": "CBK",
+        "team": "Saint Louis Billikens",
+        "opponent": "St. Bonaventure Bonnies",
+        "spread": -9.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 184,
+        "source": "CBK",
+        "team": "St. Bonaventure Bonnies",
+        "opponent": "Saint Louis Billikens",
+        "spread": 9.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 185,
+        "source": "CBK",
+        "team": "UC Riverside Highlanders",
+        "opponent": "UC Santa Barbara Gauchos",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 186,
+        "source": "CBK",
+        "team": "UC Santa Barbara Gauchos",
+        "opponent": "UC Riverside Highlanders",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T21:00:00Z"
+    },
+    {
+        "id": 187,
         "source": "CBK",
         "team": "UCF Knights",
         "opponent": "Utah Utes",
-        "spread": -11.5,
+        "spread": -9.5,
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 126,
+        "id": 188,
         "source": "CBK",
         "team": "Utah Utes",
         "opponent": "UCF Knights",
-        "spread": 11.5,
+        "spread": 9.5,
         "commence_time": "2027-01-02T21:00:00Z"
     },
     {
-        "id": 127,
+        "id": 189,
+        "source": "CBK",
+        "team": "Coppin St Eagles",
+        "opponent": "Delaware St Hornets",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 190,
+        "source": "CBK",
+        "team": "Delaware St Hornets",
+        "opponent": "Coppin St Eagles",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 191,
+        "source": "CBK",
+        "team": "Eastern Illinois Panthers",
+        "opponent": "Tennessee St Tigers",
+        "spread": 13.0,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 192,
+        "source": "CBK",
+        "team": "Tennessee St Tigers",
+        "opponent": "Eastern Illinois Panthers",
+        "spread": -13.0,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 193,
+        "source": "CBK",
+        "team": "Rhode Island Rams",
+        "opponent": "George Mason Patriots",
+        "spread": 5.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 194,
+        "source": "CBK",
+        "team": "George Mason Patriots",
+        "opponent": "Rhode Island Rams",
+        "spread": -5.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 195,
+        "source": "CBK",
+        "team": "Houston Christian Huskies",
+        "opponent": "Incarnate Word Cardinals",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 196,
+        "source": "CBK",
+        "team": "Incarnate Word Cardinals",
+        "opponent": "Houston Christian Huskies",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 197,
+        "source": "CBK",
+        "team": "Howard Bison",
+        "opponent": "South Carolina St Bulldogs",
+        "spread": -11.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 198,
+        "source": "CBK",
+        "team": "South Carolina St Bulldogs",
+        "opponent": "Howard Bison",
+        "spread": 11.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 199,
+        "source": "CBK",
+        "team": "Lindenwood Lions",
+        "opponent": "Tenn-Martin Skyhawks",
+        "spread": 5.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 200,
+        "source": "CBK",
+        "team": "Tenn-Martin Skyhawks",
+        "opponent": "Lindenwood Lions",
+        "spread": -5.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 201,
+        "source": "CBK",
+        "team": "Northwestern St Demons",
+        "opponent": "New Orleans Privateers",
+        "spread": -9.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 202,
+        "source": "CBK",
+        "team": "New Orleans Privateers",
+        "opponent": "Northwestern St Demons",
+        "spread": 9.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 203,
+        "source": "CBK",
+        "team": "SE Missouri St Redhawks",
+        "opponent": "Southern Indiana Screaming Eagles",
+        "spread": -7.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 204,
+        "source": "CBK",
+        "team": "Southern Indiana Screaming Eagles",
+        "opponent": "SE Missouri St Redhawks",
+        "spread": 7.5,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 205,
+        "source": "CBK",
+        "team": "Western Illinois Leathernecks",
+        "opponent": "SIU-Edwardsville Cougars",
+        "spread": 5.0,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 206,
+        "source": "CBK",
+        "team": "SIU-Edwardsville Cougars",
+        "opponent": "Western Illinois Leathernecks",
+        "spread": -5.0,
+        "commence_time": "2027-01-02T21:30:00Z"
+    },
+    {
+        "id": 207,
+        "source": "CBK",
+        "team": "Alabama A&M Bulldogs",
+        "opponent": "Arkansas-Pine Bluff Golden Lions",
+        "spread": -12.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 208,
+        "source": "CBK",
+        "team": "Arkansas-Pine Bluff Golden Lions",
+        "opponent": "Alabama A&M Bulldogs",
+        "spread": 12.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 209,
+        "source": "CBK",
+        "team": "Loyola (MD) Greyhounds",
+        "opponent": "Army Knights",
+        "spread": 2.0,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 210,
+        "source": "CBK",
+        "team": "Army Knights",
+        "opponent": "Loyola (MD) Greyhounds",
+        "spread": -2.0,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 211,
+        "source": "CBK",
+        "team": "Samford Bulldogs",
+        "opponent": "East Tennessee St Buccaneers",
+        "spread": 0.0,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 212,
+        "source": "CBK",
+        "team": "East Tennessee St Buccaneers",
+        "opponent": "Samford Bulldogs",
+        "spread": -0.0,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 213,
+        "source": "CBK",
+        "team": "Eastern Washington Eagles",
+        "opponent": "Utah Tech Trailblazers",
+        "spread": -5.0,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 214,
+        "source": "CBK",
+        "team": "Utah Tech Trailblazers",
+        "opponent": "Eastern Washington Eagles",
+        "spread": 5.0,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 215,
         "source": "CBK",
         "team": "San Jos\u00e9 St Spartans",
         "opponent": "Hawai'i Rainbow Warriors",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 216,
+        "source": "CBK",
+        "team": "Hawai'i Rainbow Warriors",
+        "opponent": "San Jos\u00e9 St Spartans",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 217,
+        "source": "CBK",
+        "team": "Idaho Vandals",
+        "opponent": "Southern Utah Thunderbirds",
+        "spread": -8.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 218,
+        "source": "CBK",
+        "team": "Southern Utah Thunderbirds",
+        "opponent": "Idaho Vandals",
+        "spread": 8.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 219,
+        "source": "CBK",
+        "team": "Illinois St Redbirds",
+        "opponent": "Indiana St Sycamores",
+        "spread": -12.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 220,
+        "source": "CBK",
+        "team": "Indiana St Sycamores",
+        "opponent": "Illinois St Redbirds",
+        "spread": 12.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 221,
+        "source": "CBK",
+        "team": "Jacksonville St Gamecocks",
+        "opponent": "Western Kentucky Hilltoppers",
+        "spread": 6.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 222,
+        "source": "CBK",
+        "team": "Western Kentucky Hilltoppers",
+        "opponent": "Jacksonville St Gamecocks",
+        "spread": -6.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 223,
+        "source": "CBK",
+        "team": "Lipscomb Bisons",
+        "opponent": "North Alabama Lions",
+        "spread": -4.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 224,
+        "source": "CBK",
+        "team": "North Alabama Lions",
+        "opponent": "Lipscomb Bisons",
+        "spread": 4.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 225,
+        "source": "CBK",
+        "team": "Tarleton State Texans",
+        "opponent": "North Florida Ospreys",
         "spread": -3.5,
         "commence_time": "2027-01-02T22:00:00Z"
     },
     {
-        "id": 128,
+        "id": 226,
         "source": "CBK",
-        "team": "Hawai'i Rainbow Warriors",
-        "opponent": "San Jos\u00e9 St Spartans",
+        "team": "North Florida Ospreys",
+        "opponent": "Tarleton State Texans",
         "spread": 3.5,
         "commence_time": "2027-01-02T22:00:00Z"
     },
     {
-        "id": 129,
+        "id": 227,
+        "source": "CBK",
+        "team": "Texas Southern Tigers",
+        "opponent": "Southern Jaguars",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 228,
+        "source": "CBK",
+        "team": "Southern Jaguars",
+        "opponent": "Texas Southern Tigers",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T22:00:00Z"
+    },
+    {
+        "id": 229,
+        "source": "CBK",
+        "team": "Prairie View Panthers",
+        "opponent": "Grambling St Tigers",
+        "spread": 4.0,
+        "commence_time": "2027-01-02T22:30:00Z"
+    },
+    {
+        "id": 230,
+        "source": "CBK",
+        "team": "Grambling St Tigers",
+        "opponent": "Prairie View Panthers",
+        "spread": -4.0,
+        "commence_time": "2027-01-02T22:30:00Z"
+    },
+    {
+        "id": 231,
+        "source": "CBK",
+        "team": "Stephen F. Austin Lumberjacks",
+        "opponent": "SE Louisiana Lions",
+        "spread": -11.5,
+        "commence_time": "2027-01-02T22:30:00Z"
+    },
+    {
+        "id": 232,
+        "source": "CBK",
+        "team": "SE Louisiana Lions",
+        "opponent": "Stephen F. Austin Lumberjacks",
+        "spread": 11.5,
+        "commence_time": "2027-01-02T22:30:00Z"
+    },
+    {
+        "id": 233,
+        "source": "CBK",
+        "team": "UT Rio Grande Valley Vaqueros",
+        "opponent": "Texas A&M-CC Islanders",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T22:30:00Z"
+    },
+    {
+        "id": 234,
+        "source": "CBK",
+        "team": "Texas A&M-CC Islanders",
+        "opponent": "UT Rio Grande Valley Vaqueros",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T22:30:00Z"
+    },
+    {
+        "id": 235,
         "source": "CBK",
         "team": "Mississippi St Bulldogs",
         "opponent": "Alabama Crimson Tide",
-        "spread": -1.5,
-        "commence_time": "2027-01-02T23:00:00Z"
-    },
-    {
-        "id": 130,
-        "source": "CBK",
-        "team": "Alabama Crimson Tide",
-        "opponent": "Mississippi St Bulldogs",
         "spread": 1.5,
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 131,
+        "id": 236,
+        "source": "CBK",
+        "team": "Alabama Crimson Tide",
+        "opponent": "Mississippi St Bulldogs",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 237,
+        "source": "CBK",
+        "team": "Liberty Flames",
+        "opponent": "Delaware Blue Hens",
+        "spread": -9.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 238,
+        "source": "CBK",
+        "team": "Delaware Blue Hens",
+        "opponent": "Liberty Flames",
+        "spread": 9.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 239,
+        "source": "CBK",
+        "team": "East Texas A&M Lions",
+        "opponent": "Nicholls St Colonels",
+        "spread": -6.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 240,
+        "source": "CBK",
+        "team": "Nicholls St Colonels",
+        "opponent": "East Texas A&M Lions",
+        "spread": 6.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 241,
         "source": "CBK",
         "team": "Texas Longhorns",
         "opponent": "Florida Gators",
@@ -1048,7 +1928,7 @@
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 132,
+        "id": 242,
         "source": "CBK",
         "team": "Florida Gators",
         "opponent": "Texas Longhorns",
@@ -1056,23 +1936,55 @@
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 133,
+        "id": 243,
+        "source": "CBK",
+        "team": "Idaho State Bengals",
+        "opponent": "Northern Arizona Lumberjacks",
+        "spread": 1.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 244,
+        "source": "CBK",
+        "team": "Northern Arizona Lumberjacks",
+        "opponent": "Idaho State Bengals",
+        "spread": -1.5,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 245,
         "source": "CBK",
         "team": "Louisville Cardinals",
         "opponent": "Stanford Cardinal",
-        "spread": -11.5,
+        "spread": -12.5,
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 134,
+        "id": 246,
         "source": "CBK",
         "team": "Stanford Cardinal",
         "opponent": "Louisville Cardinals",
-        "spread": 11.5,
+        "spread": 12.5,
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 135,
+        "id": 247,
+        "source": "CBK",
+        "team": "Richmond Spiders",
+        "opponent": "Loyola (Chi) Ramblers",
+        "spread": 0.0,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 248,
+        "source": "CBK",
+        "team": "Loyola (Chi) Ramblers",
+        "opponent": "Richmond Spiders",
+        "spread": -0.0,
+        "commence_time": "2027-01-02T23:00:00Z"
+    },
+    {
+        "id": 249,
         "source": "CBK",
         "team": "Maryland Terrapins",
         "opponent": "UCLA Bruins",
@@ -1080,7 +1992,7 @@
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 136,
+        "id": 250,
         "source": "CBK",
         "team": "UCLA Bruins",
         "opponent": "Maryland Terrapins",
@@ -1088,7 +2000,7 @@
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 137,
+        "id": 251,
         "source": "CBK",
         "team": "Virginia Cavaliers",
         "opponent": "SMU Mustangs",
@@ -1096,7 +2008,7 @@
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 138,
+        "id": 252,
         "source": "CBK",
         "team": "SMU Mustangs",
         "opponent": "Virginia Cavaliers",
@@ -1104,23 +2016,119 @@
         "commence_time": "2027-01-02T23:00:00Z"
     },
     {
-        "id": 139,
+        "id": 253,
+        "source": "CBK",
+        "team": "Abilene Christian Wildcats",
+        "opponent": "Jacksonville Dolphins",
+        "spread": -5.0,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 254,
+        "source": "CBK",
+        "team": "Jacksonville Dolphins",
+        "opponent": "Abilene Christian Wildcats",
+        "spread": 5.0,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 255,
+        "source": "CBK",
+        "team": "CSU Fullerton Titans",
+        "opponent": "UC Irvine Anteaters",
+        "spread": 3.0,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 256,
+        "source": "CBK",
+        "team": "UC Irvine Anteaters",
+        "opponent": "CSU Fullerton Titans",
+        "spread": -3.0,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 257,
+        "source": "CBK",
+        "team": "San Francisco Dons",
+        "opponent": "Denver Pioneers",
+        "spread": -8.5,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 258,
+        "source": "CBK",
+        "team": "Denver Pioneers",
+        "opponent": "San Francisco Dons",
+        "spread": 8.5,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 259,
+        "source": "CBK",
+        "team": "UNC Wilmington Seahawks",
+        "opponent": "Northeastern Huskies",
+        "spread": -11.5,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 260,
+        "source": "CBK",
+        "team": "Northeastern Huskies",
+        "opponent": "UNC Wilmington Seahawks",
+        "spread": 11.5,
+        "commence_time": "2027-01-03T00:00:00Z"
+    },
+    {
+        "id": 261,
         "source": "CBK",
         "team": "Pacific Tigers",
         "opponent": "Santa Clara Broncos",
-        "spread": 5.5,
+        "spread": 7.5,
         "commence_time": "2027-01-03T00:00:00Z"
     },
     {
-        "id": 140,
+        "id": 262,
         "source": "CBK",
         "team": "Santa Clara Broncos",
         "opponent": "Pacific Tigers",
-        "spread": -5.5,
+        "spread": -7.5,
         "commence_time": "2027-01-03T00:00:00Z"
     },
     {
-        "id": 141,
+        "id": 263,
+        "source": "CBK",
+        "team": "Arkansas-Little Rock Trojans",
+        "opponent": "Florida Gulf Coast Eagles",
+        "spread": -2.5,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 264,
+        "source": "CBK",
+        "team": "Florida Gulf Coast Eagles",
+        "opponent": "Arkansas-Little Rock Trojans",
+        "spread": 2.5,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 265,
+        "source": "CBK",
+        "team": "Cal Baptist Lancers",
+        "opponent": "Cal Poly Mustangs",
+        "spread": 1.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 266,
+        "source": "CBK",
+        "team": "Cal Poly Mustangs",
+        "opponent": "Cal Baptist Lancers",
+        "spread": -1.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 267,
         "source": "CBK",
         "team": "Oklahoma St Cowboys",
         "opponent": "Colorado Buffaloes",
@@ -1128,7 +2136,7 @@
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 142,
+        "id": 268,
         "source": "CBK",
         "team": "Colorado Buffaloes",
         "opponent": "Oklahoma St Cowboys",
@@ -1136,7 +2144,23 @@
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 143,
+        "id": 269,
+        "source": "CBK",
+        "team": "UC Davis Aggies",
+        "opponent": "Grand Canyon Antelopes",
+        "spread": 13.5,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 270,
+        "source": "CBK",
+        "team": "Grand Canyon Antelopes",
+        "opponent": "UC Davis Aggies",
+        "spread": -13.5,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 271,
         "source": "CBK",
         "team": "Houston Cougars",
         "opponent": "TCU Horned Frogs",
@@ -1144,7 +2168,7 @@
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 144,
+        "id": 272,
         "source": "CBK",
         "team": "TCU Horned Frogs",
         "opponent": "Houston Cougars",
@@ -1152,23 +2176,103 @@
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 145,
+        "id": 273,
         "source": "CBK",
         "team": "Wisconsin Badgers",
         "opponent": "Illinois Fighting Illini",
-        "spread": 14.5,
+        "spread": 13.5,
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 146,
+        "id": 274,
         "source": "CBK",
         "team": "Illinois Fighting Illini",
         "opponent": "Wisconsin Badgers",
-        "spread": -14.5,
+        "spread": -13.5,
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 147,
+        "id": 275,
+        "source": "CBK",
+        "team": "McNeese Cowboys",
+        "opponent": "Lamar Cardinals",
+        "spread": -10.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 276,
+        "source": "CBK",
+        "team": "Lamar Cardinals",
+        "opponent": "McNeese Cowboys",
+        "spread": 10.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 277,
+        "source": "CBK",
+        "team": "Montana St Bobcats",
+        "opponent": "N Colorado Bears",
+        "spread": -13.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 278,
+        "source": "CBK",
+        "team": "N Colorado Bears",
+        "opponent": "Montana St Bobcats",
+        "spread": 13.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 279,
+        "source": "CBK",
+        "team": "UTEP Miners",
+        "opponent": "New Mexico Lobos",
+        "spread": 11.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 280,
+        "source": "CBK",
+        "team": "New Mexico Lobos",
+        "opponent": "UTEP Miners",
+        "spread": -11.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 281,
+        "source": "CBK",
+        "team": "UNLV Rebels",
+        "opponent": "North Dakota Fighting Hawks",
+        "spread": -15.5,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 282,
+        "source": "CBK",
+        "team": "North Dakota Fighting Hawks",
+        "opponent": "UNLV Rebels",
+        "spread": 15.5,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 283,
+        "source": "CBK",
+        "team": "Portland Pilots",
+        "opponent": "Pepperdine Waves",
+        "spread": 6.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 284,
+        "source": "CBK",
+        "team": "Pepperdine Waves",
+        "opponent": "Portland Pilots",
+        "spread": -6.0,
+        "commence_time": "2027-01-03T01:00:00Z"
+    },
+    {
+        "id": 285,
         "source": "CBK",
         "team": "Tennessee Volunteers",
         "opponent": "Vanderbilt Commodores",
@@ -1176,7 +2280,7 @@
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 148,
+        "id": 286,
         "source": "CBK",
         "team": "Vanderbilt Commodores",
         "opponent": "Tennessee Volunteers",
@@ -1184,23 +2288,71 @@
         "commence_time": "2027-01-03T01:00:00Z"
     },
     {
-        "id": 149,
+        "id": 287,
+        "source": "CBK",
+        "team": "Wyoming Cowboys",
+        "opponent": "Nevada Wolf Pack",
+        "spread": 0.0,
+        "commence_time": "2027-01-03T01:15:00Z"
+    },
+    {
+        "id": 288,
+        "source": "CBK",
+        "team": "Nevada Wolf Pack",
+        "opponent": "Wyoming Cowboys",
+        "spread": -0.0,
+        "commence_time": "2027-01-03T01:15:00Z"
+    },
+    {
+        "id": 289,
         "source": "CBK",
         "team": "Texas A&M Aggies",
         "opponent": "Auburn Tigers",
-        "spread": -3.5,
+        "spread": -4.5,
         "commence_time": "2027-01-03T01:30:00Z"
     },
     {
-        "id": 150,
+        "id": 290,
         "source": "CBK",
         "team": "Auburn Tigers",
         "opponent": "Texas A&M Aggies",
-        "spread": 3.5,
+        "spread": 4.5,
         "commence_time": "2027-01-03T01:30:00Z"
     },
     {
-        "id": 151,
+        "id": 291,
+        "source": "CBK",
+        "team": "Wake Forest Demon Deacons",
+        "opponent": "Virginia Tech Hokies",
+        "spread": -1.5,
+        "commence_time": "2027-01-03T01:30:00Z"
+    },
+    {
+        "id": 292,
+        "source": "CBK",
+        "team": "Virginia Tech Hokies",
+        "opponent": "Wake Forest Demon Deacons",
+        "spread": 1.5,
+        "commence_time": "2027-01-03T01:30:00Z"
+    },
+    {
+        "id": 293,
+        "source": "CBK",
+        "team": "Long Beach St 49ers",
+        "opponent": "UC San Diego Tritons",
+        "spread": 1.5,
+        "commence_time": "2027-01-03T02:00:00Z"
+    },
+    {
+        "id": 294,
+        "source": "CBK",
+        "team": "UC San Diego Tritons",
+        "opponent": "Long Beach St 49ers",
+        "spread": -1.5,
+        "commence_time": "2027-01-03T02:00:00Z"
+    },
+    {
+        "id": 295,
         "source": "CBK",
         "team": "Arizona St Sun Devils",
         "opponent": "BYU Cougars",
@@ -1208,7 +2360,7 @@
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 152,
+        "id": 296,
         "source": "CBK",
         "team": "BYU Cougars",
         "opponent": "Arizona St Sun Devils",
@@ -1216,7 +2368,7 @@
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 153,
+        "id": 297,
         "source": "CBK",
         "team": "Sacramento St Hornets",
         "opponent": "CSU Bakersfield Roadrunners",
@@ -1224,7 +2376,7 @@
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 154,
+        "id": 298,
         "source": "CBK",
         "team": "CSU Bakersfield Roadrunners",
         "opponent": "Sacramento St Hornets",
@@ -1232,7 +2384,7 @@
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 155,
+        "id": 299,
         "source": "CBK",
         "team": "Seattle Redhawks",
         "opponent": "Loyola Marymount Lions",
@@ -1240,7 +2392,7 @@
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 156,
+        "id": 300,
         "source": "CBK",
         "team": "Loyola Marymount Lions",
         "opponent": "Seattle Redhawks",
@@ -1248,115 +2400,515 @@
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 157,
+        "id": 301,
         "source": "CBK",
         "team": "Saint Mary's Gaels",
         "opponent": "San Diego Toreros",
-        "spread": -10.5,
+        "spread": -12.5,
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 158,
+        "id": 302,
         "source": "CBK",
         "team": "San Diego Toreros",
         "opponent": "Saint Mary's Gaels",
-        "spread": 10.5,
+        "spread": 12.5,
         "commence_time": "2027-01-03T03:00:00Z"
     },
     {
-        "id": 159,
-        "source": "NBA",
-        "team": "Washington Wizards",
-        "opponent": "San Antonio Spurs",
-        "spread": 11.5,
-        "commence_time": "2027-01-01T22:10:00Z"
+        "id": 303,
+        "source": "CBK",
+        "team": "Georgetown Hoyas",
+        "opponent": "Villanova Wildcats",
+        "spread": 0.0,
+        "commence_time": "2027-01-03T17:00:00Z"
     },
     {
-        "id": 160,
-        "source": "NBA",
-        "team": "San Antonio Spurs",
-        "opponent": "Washington Wizards",
-        "spread": -11.5,
-        "commence_time": "2027-01-01T22:10:00Z"
+        "id": 304,
+        "source": "CBK",
+        "team": "Villanova Wildcats",
+        "opponent": "Georgetown Hoyas",
+        "spread": -0.0,
+        "commence_time": "2027-01-03T17:00:00Z"
     },
     {
-        "id": 161,
-        "source": "NBA",
-        "team": "Detroit Pistons",
-        "opponent": "Orlando Magic",
+        "id": 305,
+        "source": "CBK",
+        "team": "Detroit Mercy Titans",
+        "opponent": "Green Bay Phoenix",
+        "spread": 7.0,
+        "commence_time": "2027-01-03T18:00:00Z"
+    },
+    {
+        "id": 306,
+        "source": "CBK",
+        "team": "Green Bay Phoenix",
+        "opponent": "Detroit Mercy Titans",
+        "spread": -7.0,
+        "commence_time": "2027-01-03T18:00:00Z"
+    },
+    {
+        "id": 307,
+        "source": "CBK",
+        "team": "Iona Gaels",
+        "opponent": "Fairfield Stags",
+        "spread": -2.5,
+        "commence_time": "2027-01-03T18:00:00Z"
+    },
+    {
+        "id": 308,
+        "source": "CBK",
+        "team": "Fairfield Stags",
+        "opponent": "Iona Gaels",
+        "spread": 2.5,
+        "commence_time": "2027-01-03T18:00:00Z"
+    },
+    {
+        "id": 309,
+        "source": "CBK",
+        "team": "South Florida Bulls",
+        "opponent": "Memphis Tigers",
+        "spread": 0.0,
+        "commence_time": "2027-01-03T18:00:00Z"
+    },
+    {
+        "id": 310,
+        "source": "CBK",
+        "team": "Memphis Tigers",
+        "opponent": "South Florida Bulls",
+        "spread": -0.0,
+        "commence_time": "2027-01-03T18:00:00Z"
+    },
+    {
+        "id": 311,
+        "source": "CBK",
+        "team": "Merrimack Warriors",
+        "opponent": "Quinnipiac Bobcats",
         "spread": -6.5,
-        "commence_time": "2027-01-02T00:40:00Z"
+        "commence_time": "2027-01-03T18:00:00Z"
     },
     {
-        "id": 162,
-        "source": "NBA",
-        "team": "Orlando Magic",
-        "opponent": "Detroit Pistons",
+        "id": 312,
+        "source": "CBK",
+        "team": "Quinnipiac Bobcats",
+        "opponent": "Merrimack Warriors",
         "spread": 6.5,
-        "commence_time": "2027-01-02T00:40:00Z"
+        "commence_time": "2027-01-03T18:00:00Z"
     },
     {
-        "id": 163,
-        "source": "NBA",
-        "team": "Toronto Raptors",
-        "opponent": "Los Angeles Clippers",
-        "spread": -9.5,
-        "commence_time": "2027-01-02T00:40:00Z"
+        "id": 313,
+        "source": "CBK",
+        "team": "Sacred Heart Pioneers",
+        "opponent": "Canisius Golden Griffins",
+        "spread": -14.5,
+        "commence_time": "2027-01-03T19:00:00Z"
     },
     {
-        "id": 164,
-        "source": "NBA",
-        "team": "Los Angeles Clippers",
-        "opponent": "Toronto Raptors",
+        "id": 314,
+        "source": "CBK",
+        "team": "Canisius Golden Griffins",
+        "opponent": "Sacred Heart Pioneers",
+        "spread": 14.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 315,
+        "source": "CBK",
+        "team": "Northern Kentucky Norse",
+        "opponent": "Cleveland St Vikings",
+        "spread": -7.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 316,
+        "source": "CBK",
+        "team": "Cleveland St Vikings",
+        "opponent": "Northern Kentucky Norse",
+        "spread": 7.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 317,
+        "source": "CBK",
+        "team": "Creighton Bluejays",
+        "opponent": "UConn Huskies",
+        "spread": 1.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 318,
+        "source": "CBK",
+        "team": "UConn Huskies",
+        "opponent": "Creighton Bluejays",
+        "spread": -1.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 319,
+        "source": "CBK",
+        "team": "Tulsa Golden Hurricane",
+        "opponent": "Florida Atlantic Owls",
+        "spread": -9.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 320,
+        "source": "CBK",
+        "team": "Florida Atlantic Owls",
+        "opponent": "Tulsa Golden Hurricane",
+        "spread": 9.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 321,
+        "source": "CBK",
+        "team": "Wright St Raiders",
+        "opponent": "Fort Wayne Mastodons",
+        "spread": -16.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 322,
+        "source": "CBK",
+        "team": "Fort Wayne Mastodons",
+        "opponent": "Wright St Raiders",
+        "spread": 16.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 323,
+        "source": "CBK",
+        "team": "Mt. St. Mary's Mountaineers",
+        "opponent": "Manhattan Jaspers",
+        "spread": -1.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 324,
+        "source": "CBK",
+        "team": "Manhattan Jaspers",
+        "opponent": "Mt. St. Mary's Mountaineers",
+        "spread": 1.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 325,
+        "source": "CBK",
+        "team": "Marist Red Foxes",
+        "opponent": "Niagara Purple Eagles",
+        "spread": -7.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 326,
+        "source": "CBK",
+        "team": "Niagara Purple Eagles",
+        "opponent": "Marist Red Foxes",
+        "spread": 7.0,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 327,
+        "source": "CBK",
+        "team": "Robert Morris Colonials",
+        "opponent": "Northern Illinois Huskies",
+        "spread": 2.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 328,
+        "source": "CBK",
+        "team": "Northern Illinois Huskies",
+        "opponent": "Robert Morris Colonials",
+        "spread": -2.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 329,
+        "source": "CBK",
+        "team": "Saint Peter's Peacocks",
+        "opponent": "Rider Broncs",
+        "spread": -10.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 330,
+        "source": "CBK",
+        "team": "Rider Broncs",
+        "opponent": "Saint Peter's Peacocks",
+        "spread": 10.5,
+        "commence_time": "2027-01-03T19:00:00Z"
+    },
+    {
+        "id": 331,
+        "source": "CBK",
+        "team": "Charlotte 49ers",
+        "opponent": "Wichita St Shockers",
+        "spread": 1.0,
+        "commence_time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": 332,
+        "source": "CBK",
+        "team": "Wichita St Shockers",
+        "opponent": "Charlotte 49ers",
+        "spread": -1.0,
+        "commence_time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": 333,
+        "source": "CBK",
+        "team": "IUPUI Jaguars",
+        "opponent": "Youngstown St Penguins",
+        "spread": -4.0,
+        "commence_time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": 334,
+        "source": "CBK",
+        "team": "Youngstown St Penguins",
+        "opponent": "IUPUI Jaguars",
+        "spread": 4.0,
+        "commence_time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": 335,
+        "source": "CBK",
+        "team": "Oakland Golden Grizzlies",
+        "opponent": "Milwaukee Panthers",
+        "spread": -4.5,
+        "commence_time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": 336,
+        "source": "CBK",
+        "team": "Milwaukee Panthers",
+        "opponent": "Oakland Golden Grizzlies",
+        "spread": 4.5,
+        "commence_time": "2027-01-03T20:00:00Z"
+    },
+    {
+        "id": 337,
+        "source": "CBK",
+        "team": "Fresno St Bulldogs",
+        "opponent": "Washington St Cougars",
+        "spread": 2.5,
+        "commence_time": "2027-01-03T21:00:00Z"
+    },
+    {
+        "id": 338,
+        "source": "CBK",
+        "team": "Washington St Cougars",
+        "opponent": "Fresno St Bulldogs",
+        "spread": -2.5,
+        "commence_time": "2027-01-03T21:00:00Z"
+    },
+    {
+        "id": 339,
+        "source": "CBK",
+        "team": "Butler Bulldogs",
+        "opponent": "St. John's Red Storm",
         "spread": 9.5,
-        "commence_time": "2027-01-02T00:40:00Z"
+        "commence_time": "2027-01-03T22:00:00Z"
     },
     {
-        "id": 165,
-        "source": "NBA",
-        "team": "Milwaukee Bucks",
-        "opponent": "Philadelphia 76ers",
-        "spread": 12.5,
-        "commence_time": "2027-01-02T01:10:00Z"
+        "id": 340,
+        "source": "CBK",
+        "team": "St. John's Red Storm",
+        "opponent": "Butler Bulldogs",
+        "spread": -9.5,
+        "commence_time": "2027-01-03T22:00:00Z"
     },
     {
-        "id": 166,
-        "source": "NBA",
-        "team": "Philadelphia 76ers",
-        "opponent": "Milwaukee Bucks",
-        "spread": -12.5,
-        "commence_time": "2027-01-02T01:10:00Z"
+        "id": 341,
+        "source": "CBK",
+        "team": "Tulane Green Wave",
+        "opponent": "Rice Owls",
+        "spread": -1.5,
+        "commence_time": "2027-01-03T22:00:00Z"
     },
     {
-        "id": 167,
+        "id": 342,
+        "source": "CBK",
+        "team": "Rice Owls",
+        "opponent": "Tulane Green Wave",
+        "spread": 1.5,
+        "commence_time": "2027-01-03T22:00:00Z"
+    },
+    {
+        "id": 343,
+        "source": "CBK",
+        "team": "Northwestern Wildcats",
+        "opponent": "Minnesota Golden Gophers",
+        "spread": 7.0,
+        "commence_time": "2027-01-04T00:30:00Z"
+    },
+    {
+        "id": 344,
+        "source": "CBK",
+        "team": "Minnesota Golden Gophers",
+        "opponent": "Northwestern Wildcats",
+        "spread": -7.0,
+        "commence_time": "2027-01-04T00:30:00Z"
+    },
+    {
+        "id": 345,
         "source": "NBA",
-        "team": "Houston Rockets",
+        "team": "Charlotte Hornets",
+        "opponent": "Cleveland Cavaliers",
+        "spread": 2.5,
+        "commence_time": "2027-01-02T18:11:00Z"
+    },
+    {
+        "id": 346,
+        "source": "NBA",
+        "team": "Cleveland Cavaliers",
+        "opponent": "Charlotte Hornets",
+        "spread": -2.5,
+        "commence_time": "2027-01-02T18:11:00Z"
+    },
+    {
+        "id": 347,
+        "source": "NBA",
+        "team": "Denver Nuggets",
+        "opponent": "New York Knicks",
+        "spread": -3.5,
+        "commence_time": "2027-01-02T22:10:00Z"
+    },
+    {
+        "id": 348,
+        "source": "NBA",
+        "team": "New York Knicks",
+        "opponent": "Denver Nuggets",
+        "spread": 3.5,
+        "commence_time": "2027-01-02T22:10:00Z"
+    },
+    {
+        "id": 349,
+        "source": "NBA",
+        "team": "Indiana Pacers",
+        "opponent": "Minnesota Timberwolves",
+        "spread": 4.5,
+        "commence_time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": 350,
+        "source": "NBA",
+        "team": "Minnesota Timberwolves",
+        "opponent": "Indiana Pacers",
+        "spread": -4.5,
+        "commence_time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": 351,
+        "source": "NBA",
+        "team": "New Orleans Pelicans",
+        "opponent": "Miami Heat",
+        "spread": 6.5,
+        "commence_time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": 352,
+        "source": "NBA",
+        "team": "Miami Heat",
+        "opponent": "New Orleans Pelicans",
+        "spread": -6.5,
+        "commence_time": "2027-01-03T00:10:00Z"
+    },
+    {
+        "id": 353,
+        "source": "NBA",
+        "team": "Atlanta Hawks",
         "opponent": "Dallas Mavericks",
-        "spread": -13.5,
-        "commence_time": "2027-01-02T01:40:00Z"
+        "spread": -5.5,
+        "commence_time": "2027-01-03T00:40:00Z"
     },
     {
-        "id": 168,
+        "id": 354,
         "source": "NBA",
         "team": "Dallas Mavericks",
-        "opponent": "Houston Rockets",
-        "spread": 13.5,
-        "commence_time": "2027-01-02T01:40:00Z"
+        "opponent": "Atlanta Hawks",
+        "spread": 5.5,
+        "commence_time": "2027-01-03T00:40:00Z"
     },
     {
-        "id": 169,
+        "id": 355,
+        "source": "NBA",
+        "team": "Chicago Bulls",
+        "opponent": "Los Angeles Lakers",
+        "spread": 7.5,
+        "commence_time": "2027-01-03T01:10:00Z"
+    },
+    {
+        "id": 356,
+        "source": "NBA",
+        "team": "Los Angeles Lakers",
+        "opponent": "Chicago Bulls",
+        "spread": -7.5,
+        "commence_time": "2027-01-03T01:10:00Z"
+    },
+    {
+        "id": 357,
+        "source": "NBA",
+        "team": "Oklahoma City Thunder",
+        "opponent": "Utah Jazz",
+        "spread": -11.5,
+        "commence_time": "2027-01-03T01:10:00Z"
+    },
+    {
+        "id": 358,
         "source": "NBA",
         "team": "Utah Jazz",
-        "opponent": "Boston Celtics",
-        "spread": 7.5,
-        "commence_time": "2027-01-02T02:40:00Z"
+        "opponent": "Oklahoma City Thunder",
+        "spread": 11.5,
+        "commence_time": "2027-01-03T01:10:00Z"
     },
     {
-        "id": 170,
+        "id": 359,
+        "source": "NBA",
+        "team": "Golden State Warriors",
+        "opponent": "Brooklyn Nets",
+        "spread": -6.5,
+        "commence_time": "2027-01-03T01:40:00Z"
+    },
+    {
+        "id": 360,
+        "source": "NBA",
+        "team": "Brooklyn Nets",
+        "opponent": "Golden State Warriors",
+        "spread": 6.5,
+        "commence_time": "2027-01-03T01:40:00Z"
+    },
+    {
+        "id": 361,
+        "source": "NBA",
+        "team": "Phoenix Suns",
+        "opponent": "Sacramento Kings",
+        "spread": -13.5,
+        "commence_time": "2027-01-03T02:10:00Z"
+    },
+    {
+        "id": 362,
+        "source": "NBA",
+        "team": "Sacramento Kings",
+        "opponent": "Phoenix Suns",
+        "spread": 13.5,
+        "commence_time": "2027-01-03T02:10:00Z"
+    },
+    {
+        "id": 363,
+        "source": "NBA",
+        "team": "Portland Trail Blazers",
+        "opponent": "Boston Celtics",
+        "spread": 1.5,
+        "commence_time": "2027-01-03T03:10:00Z"
+    },
+    {
+        "id": 364,
         "source": "NBA",
         "team": "Boston Celtics",
-        "opponent": "Utah Jazz",
-        "spread": -7.5,
-        "commence_time": "2027-01-02T02:40:00Z"
+        "opponent": "Portland Trail Blazers",
+        "spread": -1.5,
+        "commence_time": "2027-01-03T03:10:00Z"
     }
 ]
